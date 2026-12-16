@@ -1,0 +1,767 @@
+{
+ "IOs": {
+  "inputs": [
+   {
+    "name": "input",
+    "shape": [
+     7,
+     4,
+     9,
+     9
+    ],
+    "datafile": "input.raw",
+    "bitwidth": 16,
+    "io_tiles": [
+     {
+      "name": "io16in_input_host_stencil_lane0_read_0",
+      "addr": {
+       "dimensionality": 6,
+       "cycle_starting_addr": [
+        59
+       ],
+       "cycle_stride": [
+        1,
+        7,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        7,
+        4,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        4,
+        36,
+        4,
+        36,
+        1,
+        108
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 2,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_input_host_stencil_lane1_read_0",
+      "addr": {
+       "dimensionality": 6,
+       "cycle_starting_addr": [
+        60
+       ],
+       "cycle_stride": [
+        1,
+        7,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        7,
+        4,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        4,
+        36,
+        4,
+        36,
+        1,
+        108
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 6,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_input_host_stencil_lane2_read_0",
+      "addr": {
+       "dimensionality": 6,
+       "cycle_starting_addr": [
+        61
+       ],
+       "cycle_stride": [
+        1,
+        7,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        7,
+        4,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        4,
+        36,
+        4,
+        36,
+        1,
+        108
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 10,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_input_host_stencil_lane3_read_0",
+      "addr": {
+       "dimensionality": 6,
+       "cycle_starting_addr": [
+        62
+       ],
+       "cycle_stride": [
+        1,
+        7,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        7,
+        4,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        4,
+        36,
+        4,
+        36,
+        1,
+        108
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 14,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_input_host_stencil_lane4_read_0",
+      "addr": {
+       "dimensionality": 6,
+       "cycle_starting_addr": [
+        63
+       ],
+       "cycle_stride": [
+        1,
+        7,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        7,
+        4,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        4,
+        36,
+        4,
+        36,
+        1,
+        108
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 18,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_input_host_stencil_lane5_read_0",
+      "addr": {
+       "dimensionality": 6,
+       "cycle_starting_addr": [
+        64
+       ],
+       "cycle_stride": [
+        1,
+        7,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        7,
+        4,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        4,
+        36,
+        4,
+        36,
+        1,
+        108
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 22,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_input_host_stencil_lane6_read_0",
+      "addr": {
+       "dimensionality": 6,
+       "cycle_starting_addr": [
+        65
+       ],
+       "cycle_stride": [
+        1,
+        7,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        7,
+        4,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        4,
+        36,
+        4,
+        36,
+        1,
+        108
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 26,
+      "y_pos": 0
+     }
+    ]
+   },
+   {
+    "name": "kernel",
+    "shape": [
+     7,
+     4,
+     28,
+     3,
+     3
+    ],
+    "datafile": "kernel.raw",
+    "bitwidth": 16,
+    "io_tiles": [
+     {
+      "name": "io16in_kernel_host_stencil_lane0_read_0",
+      "addr": {
+       "dimensionality": 5,
+       "cycle_starting_addr": [
+        7
+       ],
+       "cycle_stride": [
+        1,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        28,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        1,
+        112,
+        336,
+        28,
+        0
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 0,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_kernel_host_stencil_lane1_read_0",
+      "addr": {
+       "dimensionality": 5,
+       "cycle_starting_addr": [
+        7
+       ],
+       "cycle_stride": [
+        1,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        28,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        1,
+        112,
+        336,
+        28,
+        0
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 4,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_kernel_host_stencil_lane2_read_0",
+      "addr": {
+       "dimensionality": 5,
+       "cycle_starting_addr": [
+        7
+       ],
+       "cycle_stride": [
+        1,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        28,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        1,
+        112,
+        336,
+        28,
+        0
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 8,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_kernel_host_stencil_lane3_read_0",
+      "addr": {
+       "dimensionality": 5,
+       "cycle_starting_addr": [
+        7
+       ],
+       "cycle_stride": [
+        1,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        28,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        1,
+        112,
+        336,
+        28,
+        0
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 12,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_kernel_host_stencil_lane4_read_0",
+      "addr": {
+       "dimensionality": 5,
+       "cycle_starting_addr": [
+        7
+       ],
+       "cycle_stride": [
+        1,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        28,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        1,
+        112,
+        336,
+        28,
+        0
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 16,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_kernel_host_stencil_lane5_read_0",
+      "addr": {
+       "dimensionality": 5,
+       "cycle_starting_addr": [
+        7
+       ],
+       "cycle_stride": [
+        1,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        28,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        1,
+        112,
+        336,
+        28,
+        0
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 20,
+      "y_pos": 0
+     },
+     {
+      "name": "io16in_kernel_host_stencil_lane6_read_0",
+      "addr": {
+       "dimensionality": 5,
+       "cycle_starting_addr": [
+        7
+       ],
+       "cycle_stride": [
+        1,
+        28,
+        84,
+        252,
+        1008
+       ],
+       "extent": [
+        28,
+        3,
+        3,
+        4,
+        2
+       ],
+       "read_data_starting_addr": [
+        0
+       ],
+       "read_data_stride": [
+        1,
+        112,
+        336,
+        28,
+        0
+       ]
+      },
+      "mode": "STATIC",
+      "x_pos": 24,
+      "y_pos": 0
+     }
+    ]
+   }
+  ],
+  "outputs": [
+   {
+    "name": "output",
+    "shape": [
+     7,
+     4,
+     7,
+     7
+    ],
+    "datafile": "output.raw",
+    "bitwidth": 16,
+    "io_tiles": [
+     {
+      "name": "io16_hw_output_stencil_lane0_write_0",
+      "addr": {
+       "dimensionality": 2,
+       "cycle_starting_addr": [
+        1918
+       ],
+       "cycle_stride": [
+        1,
+        39
+       ],
+       "extent": [
+        28,
+        7
+       ],
+       "write_data_starting_addr": [
+        0
+       ],
+       "write_data_stride": [
+        1,
+        28
+       ]
+      },
+      "mode": "VALID",
+      "x_pos": 1,
+      "y_pos": 0
+     },
+     {
+      "name": "io16_hw_output_stencil_lane1_write_0",
+      "addr": {
+       "dimensionality": 2,
+       "cycle_starting_addr": [
+        1918
+       ],
+       "cycle_stride": [
+        1,
+        39
+       ],
+       "extent": [
+        28,
+        7
+       ],
+       "write_data_starting_addr": [
+        0
+       ],
+       "write_data_stride": [
+        1,
+        28
+       ]
+      },
+      "mode": "VALID",
+      "x_pos": 5,
+      "y_pos": 0
+     },
+     {
+      "name": "io16_hw_output_stencil_lane2_write_0",
+      "addr": {
+       "dimensionality": 2,
+       "cycle_starting_addr": [
+        1918
+       ],
+       "cycle_stride": [
+        1,
+        39
+       ],
+       "extent": [
+        28,
+        7
+       ],
+       "write_data_starting_addr": [
+        0
+       ],
+       "write_data_stride": [
+        1,
+        28
+       ]
+      },
+      "mode": "VALID",
+      "x_pos": 9,
+      "y_pos": 0
+     },
+     {
+      "name": "io16_hw_output_stencil_lane3_write_0",
+      "addr": {
+       "dimensionality": 2,
+       "cycle_starting_addr": [
+        1918
+       ],
+       "cycle_stride": [
+        1,
+        39
+       ],
+       "extent": [
+        28,
+        7
+       ],
+       "write_data_starting_addr": [
+        0
+       ],
+       "write_data_stride": [
+        1,
+        28
+       ]
+      },
+      "mode": "VALID",
+      "x_pos": 13,
+      "y_pos": 0
+     },
+     {
+      "name": "io16_hw_output_stencil_lane4_write_0",
+      "addr": {
+       "dimensionality": 2,
+       "cycle_starting_addr": [
+        1918
+       ],
+       "cycle_stride": [
+        1,
+        39
+       ],
+       "extent": [
+        28,
+        7
+       ],
+       "write_data_starting_addr": [
+        0
+       ],
+       "write_data_stride": [
+        1,
+        28
+       ]
+      },
+      "mode": "VALID",
+      "x_pos": 17,
+      "y_pos": 0
+     },
+     {
+      "name": "io16_hw_output_stencil_lane5_write_0",
+      "addr": {
+       "dimensionality": 2,
+       "cycle_starting_addr": [
+        1918
+       ],
+       "cycle_stride": [
+        1,
+        39
+       ],
+       "extent": [
+        28,
+        7
+       ],
+       "write_data_starting_addr": [
+        0
+       ],
+       "write_data_stride": [
+        1,
+        28
+       ]
+      },
+      "mode": "VALID",
+      "x_pos": 21,
+      "y_pos": 0
+     },
+     {
+      "name": "io16_hw_output_stencil_lane6_write_0",
+      "addr": {
+       "dimensionality": 2,
+       "cycle_starting_addr": [
+        1918
+       ],
+       "cycle_stride": [
+        1,
+        39
+       ],
+       "extent": [
+        28,
+        7
+       ],
+       "write_data_starting_addr": [
+        0
+       ],
+       "write_data_stride": [
+        1,
+        28
+       ]
+      },
+      "mode": "VALID",
+      "x_pos": 25,
+      "y_pos": 0
+     }
+    ]
+   }
+  ]
+ },
+ "testing": {
+  "bitstream": "design.bs",
+  "coreir": "design_top.json",
+  "placement": "design.place"
+ }
+}

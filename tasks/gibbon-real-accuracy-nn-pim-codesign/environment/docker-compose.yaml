@@ -1,0 +1,27 @@
+services:
+  main:
+    depends_on:
+      simulator:
+        condition: service_healthy
+    security_opt: ["no-new-privileges:true"]
+    volumes:
+      - mnsim-trust:/run/mnsim-trust:ro
+  # The MNSIM service counts each result it gives in its own log, which no other service mounts
+  # (docs/infra.md, "Counting in the sidecar"); the collect hook seals it.
+  simulator:
+    build:
+      context: .
+      dockerfile: SimulatorDockerfile
+    expose: ["8080"]
+    volumes:
+      - mnsim-trust:/run/mnsim-trust
+    # The counter keeps its log at /var/lib/counter in the container's own filesystem (it creates the
+    # directory, mode 0700): Harbor copies artifacts with `docker compose cp`, which skips tmpfs mounts.
+    healthcheck:
+      test: "python3 -c 'import urllib.request; urllib.request.urlopen('\"'\"'http://localhost:8080/health'\"'\"', timeout=2).read()'"
+      interval: 2s
+      timeout: 5s
+      retries: 120
+      start_period: 5s
+volumes:
+  mnsim-trust:

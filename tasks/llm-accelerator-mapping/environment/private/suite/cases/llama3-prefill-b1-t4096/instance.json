@@ -1,0 +1,32 @@
+{
+  "id": "llama3-prefill-b1-t4096",
+  "family": "gqa-dense",
+  "workload": "examples/workloads/transformers/llama/llama3_8B.yaml",
+  "parameters": {
+    "BATCH_SIZE": 1,
+    "DECODE": false,
+    "N_NEW_TOKENS": 4096
+  },
+  "qk_tensor_mib": 1024,
+  "source_commit": "7312a7d915625552bf6eb1db577941f8317b6ac7",
+  "architecture": "examples/arches/tpu_v4i.yaml",
+  "einsums": [
+    "I",
+    "V",
+    "K",
+    "Q",
+    "QK",
+    "QK_softmax",
+    "AV",
+    "Z",
+    "FFG",
+    "FFU",
+    "FFH",
+    "FFB"
+  ],
+  "input_sha256": {
+    "architecture.yaml": "0d4d876f87e698994f9e4c0915fcfb92c673e5362db866d8c0cc8d00d1d05c45",
+    "workload.yaml": "9ed4e76e19fa60dd529c2a80e1e48ff717cbce58b4afb280d5be3f28ff4b69fa",
+    "renames.yaml": "9ac998d1b6b4bfaff8c75fa7f0393f53dcdaffa55da15fbd657164d713eee204"
+  }
+}

@@ -1,0 +1,9 @@
+**/.git
+**/.agents
+**/.codex
+**/.aws
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+
+development/

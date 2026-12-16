@@ -1,0 +1,15 @@
+{
+  "id": "qwen3-8b-decode",
+  "source_commit": "7312a7d915625552bf6eb1db577941f8317b6ac7",
+  "input_sha256": {
+    "architecture.yaml": "0d4d876f87e698994f9e4c0915fcfb92c673e5362db866d8c0cc8d00d1d05c45",
+    "workload.yaml": "0af9d19aacfd8742b9071a2e3ee5838381c297824366ba9d38e5635102e69eab",
+    "renames.yaml": "9ac998d1b6b4bfaff8c75fa7f0393f53dcdaffa55da15fbd657164d713eee204"
+  },
+  "parameters": {
+    "BATCH_SIZE": 1,
+    "DECODE": true,
+    "N_NEW_TOKENS": 1,
+    "N_CACHED_TOKENS": 2048
+  }
+}

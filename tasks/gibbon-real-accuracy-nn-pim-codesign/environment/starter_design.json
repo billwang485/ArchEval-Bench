@@ -1,0 +1,88 @@
+{
+  "schema_version": "4.0",
+  "model": {
+    "stem_channels": 16,
+    "stages": [
+      [
+        {
+          "channels": 16,
+          "kernel": 3,
+          "groups": 1
+        },
+        {
+          "channels": 16,
+          "kernel": 3,
+          "groups": 1
+        }
+      ],
+      [
+        {
+          "channels": 16,
+          "kernel": 3,
+          "groups": 1
+        },
+        {
+          "channels": 16,
+          "kernel": 3,
+          "groups": 1
+        }
+      ],
+      [
+        {
+          "channels": 16,
+          "kernel": 3,
+          "groups": 1
+        },
+        {
+          "channels": 16,
+          "kernel": 3,
+          "groups": 1
+        }
+      ]
+    ],
+    "boundaries": [
+      {
+        "channels": 16,
+        "kernel": 3,
+        "groups": 1
+      },
+      {
+        "channels": 16,
+        "kernel": 3,
+        "groups": 1
+      }
+    ]
+  },
+  "quantization": {
+    "weight_bits": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "activation_bits": [
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9,
+      9
+    ]
+  },
+  "hardware": {
+    "xbar_size": 64,
+    "adc_bits": 8,
+    "dac_bits": 2,
+    "cell_bits": 2
+  }
+}

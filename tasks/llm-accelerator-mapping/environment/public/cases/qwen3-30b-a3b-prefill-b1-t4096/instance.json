@@ -1,0 +1,14 @@
+{
+  "id": "qwen3-30b-a3b-prefill-b1-t4096",
+  "source_commit": "7312a7d915625552bf6eb1db577941f8317b6ac7",
+  "input_sha256": {
+    "architecture.yaml": "0d4d876f87e698994f9e4c0915fcfb92c673e5362db866d8c0cc8d00d1d05c45",
+    "workload.yaml": "8783ecfd293767e12355da151e014bbe606bedb4401bb3ea51d15ebb3d013f69",
+    "renames.yaml": "9ac998d1b6b4bfaff8c75fa7f0393f53dcdaffa55da15fbd657164d713eee204"
+  },
+  "parameters": {
+    "BATCH_SIZE": 1,
+    "DECODE": false,
+    "N_NEW_TOKENS": 4096
+  }
+}

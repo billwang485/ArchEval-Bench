@@ -1,0 +1,35 @@
+{
+  "id": "qwen3-30b-a3b-decode",
+  "development_role": "structure_transfer",
+  "family": "gqa-moe",
+  "workload": "examples/workloads/transformers/qwen/qwen3_30B_A3B.yaml",
+  "parameters": {
+    "BATCH_SIZE": 1,
+    "DECODE": true,
+    "N_NEW_TOKENS": 1,
+    "N_CACHED_TOKENS": 2048
+  },
+  "source_commit": "7312a7d915625552bf6eb1db577941f8317b6ac7",
+  "architecture": "examples/arches/tpu_v4i.yaml",
+  "einsums": [
+    "I",
+    "V",
+    "K",
+    "Q",
+    "QK",
+    "QK_softmax",
+    "AV",
+    "Z",
+    "Z_per_expert",
+    "FFG",
+    "FFU",
+    "FFH",
+    "FFD",
+    "FFB"
+  ],
+  "input_sha256": {
+    "architecture.yaml": "0d4d876f87e698994f9e4c0915fcfb92c673e5362db866d8c0cc8d00d1d05c45",
+    "workload.yaml": "ac9ac21b8d10645df56e33346ed4598512d97f7198046bc9d76e073dc1665bf1",
+    "renames.yaml": "9ac998d1b6b4bfaff8c75fa7f0393f53dcdaffa55da15fbd657164d713eee204"
+  }
+}

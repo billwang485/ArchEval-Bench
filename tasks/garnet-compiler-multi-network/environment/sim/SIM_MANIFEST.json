@@ -1,0 +1,140 @@
+{
+ "bundle": "garnet-sim-r3.tar.gz",
+ "bundle_sha256": "fbcbb4b8cc0dc53434835a14c5650427468b8e63ba7d647d7ca6ac3d4a146754",
+ "files": {
+  "Vtop": "74600af8e1f52294d64c1d86978fc83852e6935bfa8e538bd81d450e9af1dd03",
+  "libcgra.so": "1d09432044143a497b6dbb4a54a46bd842193f430158cff2c55819aef15b2024"
+ },
+ "runtime_libraries": {
+  "file": "runtime-libraries-r5.tar.gz",
+  "sha256": "09c93caf53b1b01856f85944f8dd163bd59259405cd7cef6d8d349e57bc109af",
+  "members": {
+   "toolchain_placehold_pl/lib/libatomic.so.1.2.0": "12225c5780d6a97b3b7fd559f29a1d6afc5480a9981ce5e3bbf4219587286aa3",
+   "toolchain_placehold_pl/lib/libgcc_s.so": "69a56a9993b7729b29b274e65016031c81f2397f176ed5ad44d59bd50425e0bd",
+   "toolchain_placehold_pl/lib/libgcc_s.so.1": "5444fbe71e8cfe3bd05cdf2b44bd8c2e553e6e7e276977089b5e4e1a1ceed531",
+   "toolchain_placehold_pl/lib/libstdc++.so.6.0.36": "10f0d3c46c070acd4abea2ccf2500ff0ec77e9b90154b82ea2720dba05510cb9"
+  },
+  "links": {
+   "toolchain_placehold_pl/lib/libatomic.so": "libatomic.so.1.2.0",
+   "toolchain_placehold_pl/lib/libatomic.so.1": "libatomic.so.1.2.0",
+   "toolchain_placehold_pl/lib/libstdc++.so": "libstdc++.so.6.0.36",
+   "toolchain_placehold_pl/lib/libstdc++.so.6": "libstdc++.so.6.0.36"
+  }
+ },
+ "install_paths": {
+  "Vtop": "/opt/garnet-sim/Vtop",
+  "libcgra.so": "/output/aha/garnet/tests/test_app/libcgra.so (absolute NEEDED path in Vtop)",
+  "runtime_libraries": "/output/toolchain_placehold_pl/lib (RPATH in Vtop and libcgra.so)",
+  "sources": "/opt/garnet-sim/src (the tb/, lib/ and Makefile listed in build.inputs.test_app_sources_sha256; read-only)"
+ },
+ "interface": {
+  "plusargs": {
+   "+APP0=<app dir>": "staged application",
+   "+TB_RUNTIME_CONTRACT": "complete-invocation runtime protocol (the mode the evaluator runs)",
+   "+TB_KERNEL_MAX_WAIT=<cycles>": "bound on each G2F/F2G interrupt wait (default MAX_WAIT = 6000000)",
+   "+TB_DRAIN_MAX=<cycles>": "bound on the post-closure drain and on the reset (default 4096)",
+   "+TB_TRACE_ALL": "without +TB_RUNTIME_CONTRACT: W and L trace rows for the whole simulation",
+   "+TB_PROC_IO_ONLY": "processor I/O calibration only",
+   "+TB_AXIL_IO_ONLY": "AXI-lite I/O calibration only"
+  },
+  "markers": [
+   "TB_READBACK_MISMATCHES=<n>",
+   "TB_FAIL at <t>: <reason>",
+   "TB_LIMITS",
+   "TB_TRACE_SUMMARY",
+   "TB_SIM_FINISHED",
+   "TB_AXIL_IO_CALIBRATION_COMPLETE",
+   "TB_PROCESSOR_IO_CALIBRATION_COMPLETE",
+   "TB_PROCESSOR_WRITE_PHASE_CALIBRATION_COMPLETE"
+  ],
+  "trace_file": "tb_memory_events.csv (written in the working directory)",
+  "observer_instances": "top.dut.tb_observer; tb_write_observer (SRAM arrays), tb_logical_observer (store DMA), tb_drain_observer (GLB tiles), tb_global_pending (global buffer)"
+ },
+ "build": {
+  "image": "docker.io/stanfordaha/garnet@sha256:8a89fbe0bfc8a23feaf3699e7c0beefe76f2ea23e523cc775f127b40ebaec427",
+  "build_root_in_container": "/output (host build directory bind-mounted; no host path is embedded)",
+  "toolchain": "Verilator 5.028 2024-08-21 (conda-forge build 0), conda gcc 13.4.0, prefix /output/toolchain_placehold_pl",
+  "inputs": {
+   "rtl_workspace": {
+    "file": "workspace.tar.gz (pinned-image Garnet workspace with the generated garnet.v and the test_app)",
+    "sha256": "75b6ae470f61ae8d236ea4d64aea3cba2bedbf134d2f17dd3c4d3d531075b15d"
+   },
+   "garnet_v_sha256": "1a203b3db997d2e6fb39919ecec21cb957f6816721a89665894db2b21ca1783a",
+   "compiler_toolchain": {
+    "file": "compiler-r4.tar.gz",
+    "sha256": "a5b37ab25053f96f4fdb9382a467bcf01a7fe2f83a795f57e31bd078e7551954"
+   },
+   "test_app_sources_sha256": {
+    "tb/CGRA.cpp": "fb3bce6df8391b33ff0945d0656b2763b6f72c08f37b87e84ca0dcc40c0e0344",
+    "tb/axil_driver.sv": "547995bae49cf660dc17aadc25c4b8ce23accc2486af3d02a2459f6dd4bde83c",
+    "tb/axil_ifc.sv": "123ca3f05751fbe62ed760648af6a8f4008a2ed30f97c15054e90cbe957de010",
+    "tb/axil_io_calibration.sv": "51a4e1cc9d699871ca146721ae08ed11a6d32661e471b75916ccde8d1f17eeaa",
+    "tb/environment.sv": "5a70ae117749bd65326b35528c35fe7dd8c1b3cba157b3e266628f4c92d8046d",
+    "tb/garnet_test.sv": "d2ff7647ac8a83d3d425077a189a8fcb3553ff54be817f34186419b3e3488839",
+    "tb/kernel.sv": "541dbfd9306fb2b7df0244658d3a9b9868e1d6c486f770d8f72310f44585c2ce",
+    "tb/proc_driver.sv": "d4d6a0bae0ce01d1575ea4cd3a4193825823a49c69762079e1e39f65a9f55ecd",
+    "tb/proc_ifc.sv": "9d091797b43849b52526d9caeb3898c14fac05000fd59c10795052082a42ae92",
+    "tb/proc_io_calibration.sv": "89b7d7b49b7e15d6927e3500a6113de1b698e450b8d36791c8ef20991b7f1794",
+    "tb/tb_cgra.f": "476c3ae91fe99520e5fc1e648097056e8ed8ae5fbe090aa726173afa6c53adc2",
+    "tb/tb_drain_observer.sv": "7ee7e440a32a32ba87042ffd9505db3c32df63fbb7dc4cb469c14464b6fd6b40",
+    "tb/tb_observer.sv": "21a0a916004e8f4ed9dd9dc0baffb9b38cec52e62a0d4be111b8b3d17fe4d7de",
+    "tb/tb_runtime_finish.sv": "6db6ba59424d17b4e755c8b368d2cd7da8b1d7c79169179188ccffea0e1e2cc5",
+    "tb/top.sv": "972350c0570423e96586ece6f9b49344e1ef75299c406ab33062dde6ca0cdd96",
+    "Makefile": "e3e8da0ee1d8248b0e9ba4d16175228e859aede20109a43741d1cf5ccd62b726",
+    "lib/gen.c": "53cd32e719a049ea850b28221ce1409cb22bd079b0a1473255b7cc99574c8a7e",
+    "lib/gen.h": "8a14c740611435cabb83cdc8350690fd78755b78c6c36c86ed33e8f714c798d9",
+    "lib/map.c": "4c834e95ee6456360c084c6d73cd46a63d2a4dcaa26a105514d9ad36b9c19286",
+    "lib/map.h": "de30d22ca77d505115721c939f37bfff071ab58107bc860c4f55e78196f00397",
+    "lib/parser.c": "36cd5fdc5f3ae24ac76613f4bcdaf1f3b3fd616108e3bcf7eaca7fa34a70a395",
+    "lib/parser.h": "59c1977357d570f8d91972ba7dadc79e0251918851ab88b8eb8de0818cb0313d",
+    "lib/tiny-json.c": "a4f3cb7742fed811b7519c397fa3e82068e60c77540aa40d788734f1b7261573",
+    "lib/tiny-json.h": "83d1b5c034dee9e5ef82ea3e0f187f88984175f6cc51573973331e815175b31c"
+   }
+  },
+  "upstream": {
+   "repository": "https://github.com/StanfordAHA/garnet",
+   "path": "tests/test_app",
+   "base_commits": {
+    "tb/axil_driver.sv, tb/axil_ifc.sv, tb/environment.sv, tb/garnet_test.sv, tb/kernel.sv, tb/proc_driver.sv, tb/proc_ifc.sv, tb/tb_cgra.f": "fef0778274597afa61275a02508c0a57839d613a (2024-12-06, Verilator-compatible testbench, phase 2/2)",
+    "tb/top.sv, lib/*, Makefile": "7ad299522ec6df4a1e13c7331b7385fbfb69b397 (2024-10-15, the garnet submodule of the pinned image)"
+   },
+   "unchanged": [
+    "lib/gen.c",
+    "lib/gen.h",
+    "lib/map.h",
+    "lib/tiny-json.c",
+    "lib/tiny-json.h",
+    "tb/axil_ifc.sv",
+    "tb/proc_ifc.sv"
+   ],
+   "modified": [
+    "Makefile",
+    "lib/map.c",
+    "lib/parser.c",
+    "lib/parser.h",
+    "tb/axil_driver.sv",
+    "tb/environment.sv",
+    "tb/garnet_test.sv",
+    "tb/kernel.sv",
+    "tb/proc_driver.sv",
+    "tb/tb_cgra.f",
+    "tb/top.sv"
+   ],
+   "added": [
+    "tb/CGRA.cpp",
+    "tb/axil_io_calibration.sv",
+    "tb/proc_io_calibration.sv",
+    "tb/tb_drain_observer.sv",
+    "tb/tb_observer.sv",
+    "tb/tb_runtime_finish.sv"
+   ]
+  },
+  "steps": [
+   "extract workspace.tar.gz and compiler-r4.tar.gz under /output; replace aha/garnet/tests/test_app/{tb,lib,Makefile} with the sources listed above (the Makefile is the listed one, modified against the base commit)",
+   "make libcgra.so",
+   "make generate TOOL=VERILATOR COMPILE_RTL_ARGS=\"+define+CLK_PERIOD=1ns -j 8\"",
+   "make -C obj_dir -f Vtop.mk (objects of .cpp files larger than 8 MB at -j6, the rest at -j14)",
+   "bundle: Vtop and libcgra.so, mode 755, owner root:root, gzip without name or timestamp"
+  ]
+ }
+}

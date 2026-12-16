@@ -1,0 +1,446 @@
+{
+  "opcodes": {
+    "add": [
+      "xd",
+      "x",
+      "x"
+    ],
+    "addi": [
+      "xd",
+      "x",
+      "i"
+    ],
+    "and": [
+      "xd",
+      "x",
+      "x"
+    ],
+    "andi": [
+      "xd",
+      "x",
+      "i"
+    ],
+    "beq": [
+      "x",
+      "x",
+      "label"
+    ],
+    "beqz": [
+      "x",
+      "label"
+    ],
+    "bge": [
+      "x",
+      "x",
+      "label"
+    ],
+    "bgez": [
+      "x",
+      "label"
+    ],
+    "bgt": [
+      "x",
+      "x",
+      "label"
+    ],
+    "bgtz": [
+      "x",
+      "label"
+    ],
+    "ble": [
+      "x",
+      "x",
+      "label"
+    ],
+    "blez": [
+      "x",
+      "label"
+    ],
+    "blt": [
+      "x",
+      "x",
+      "label"
+    ],
+    "bltz": [
+      "x",
+      "label"
+    ],
+    "bne": [
+      "x",
+      "x",
+      "label"
+    ],
+    "bnez": [
+      "x",
+      "label"
+    ],
+    "fadd": [
+      "f",
+      "f",
+      "f"
+    ],
+    "fdiv": [
+      "f",
+      "f",
+      "f"
+    ],
+    "flw": [
+      "f",
+      "mem"
+    ],
+    "fmul": [
+      "f",
+      "f",
+      "f"
+    ],
+    "fsub": [
+      "f",
+      "f",
+      "f"
+    ],
+    "fsw": [
+      "f",
+      "mem"
+    ],
+    "j": [
+      "label"
+    ],
+    "ld": [
+      "xd",
+      "mem"
+    ],
+    "li": [
+      "xd",
+      "i"
+    ],
+    "lw": [
+      "xd",
+      "mem"
+    ],
+    "mul": [
+      "xd",
+      "x",
+      "x"
+    ],
+    "muli": [
+      "xd",
+      "x",
+      "i"
+    ],
+    "or": [
+      "xd",
+      "x",
+      "x"
+    ],
+    "ori": [
+      "xd",
+      "x",
+      "i"
+    ],
+    "sd": [
+      "x",
+      "mem"
+    ],
+    "slli": [
+      "xd",
+      "x",
+      "shift"
+    ],
+    "srli": [
+      "xd",
+      "x",
+      "shift"
+    ],
+    "sub": [
+      "xd",
+      "x",
+      "x"
+    ],
+    "sw": [
+      "x",
+      "mem"
+    ],
+    "vadd.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vadd.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vadd.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vfadd.vf": [
+      "v",
+      "v",
+      "f"
+    ],
+    "vfadd.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vfcvt.f.x.v": [
+      "v",
+      "v"
+    ],
+    "vfcvt.x.f.v": [
+      "v",
+      "v"
+    ],
+    "vfdiv.vf": [
+      "v",
+      "v",
+      "f"
+    ],
+    "vfdiv.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vfmacc.vf": [
+      "v",
+      "v",
+      "f"
+    ],
+    "vfmacc.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vfmul.vf": [
+      "v",
+      "v",
+      "f"
+    ],
+    "vfmul.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vfmv.f.s": [
+      "f",
+      "v"
+    ],
+    "vfmv.s.f": [
+      "v",
+      "f"
+    ],
+    "vfredomax.vs": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vfredosum.vs": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vfsub.vf": [
+      "v",
+      "v",
+      "f"
+    ],
+    "vfsub.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vid.v": [
+      "v",
+      "v"
+    ],
+    "vle32.v": [
+      "v",
+      "mem"
+    ],
+    "vluxei32.v": [
+      "v",
+      "mem",
+      "v",
+      "v"
+    ],
+    "vmand.mm": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmor.mm": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmseq.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vmseq.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmseq.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vmset.m": [
+      "v"
+    ],
+    "vmsge.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vmsge.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmsge.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vmsgt.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vmsgt.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmsgt.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vmsle.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vmsle.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmsle.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vmslt.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vmslt.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmslt.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vmsne.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vmsne.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmsne.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vmul.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vmul.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vmv.v.i": [
+      "v",
+      "i32"
+    ],
+    "vredmax.vs": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vredmin.vs": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vredsum.vs": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vse32.v": [
+      "v",
+      "mem"
+    ],
+    "vsetvli": [
+      "t0",
+      "a0",
+      "e32",
+      "m1"
+    ],
+    "vsll.vi": [
+      "v",
+      "v",
+      "vshift"
+    ],
+    "vsrl.vi": [
+      "v",
+      "v",
+      "vshift"
+    ],
+    "vsub.vi": [
+      "v",
+      "v",
+      "i"
+    ],
+    "vsub.vv": [
+      "v",
+      "v",
+      "v"
+    ],
+    "vsub.vx": [
+      "v",
+      "v",
+      "x"
+    ],
+    "vsuxei32.v": [
+      "v",
+      "mem",
+      "v",
+      "v"
+    ]
+  },
+  "register_indices": [
+    0,
+    255
+  ]
+}

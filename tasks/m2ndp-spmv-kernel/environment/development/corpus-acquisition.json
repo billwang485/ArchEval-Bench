@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "source": {
+    "url": "https://huggingface.co/datasets/Csed-dev/matrixpfn-suitesparse/resolve/fef5b7d8905202444d77e1bb86ca6554f326ce4c/suitesparse.tar.gz",
+    "bytes": 1932344112,
+    "sha256": "af0a778f5593fb7d37eef109025069da0aa71024d652c714244912128f241e8a"
+  },
+  "members": [
+    {
+      "path": "data/1296/boyd1.mtx.gz",
+      "archive_path": "suitesparse/boyd1/boyd1.mtx",
+      "raw_bytes": 11968468,
+      "raw_sha256": "abb54c90be3238903658073918777fb759890ea22cc5a6014681c71a87a44abc",
+      "compressed_bytes": 3633488,
+      "compressed_sha256": "57752bf6319354c3e9b7069cff733760ae57c6af90eb4bc899830a054229743b"
+    },
+    {
+      "path": "data/447/rim.mtx.gz",
+      "archive_path": "suitesparse/rim/rim.mtx",
+      "raw_bytes": 30334492,
+      "raw_sha256": "925673cd967387cef99191422ad101d1fb5d8ba962b66f7b4c7f450d6044bc59",
+      "compressed_bytes": 13646706,
+      "compressed_sha256": "69368dc6d4066fab3843e0c60697240c8fee2f8bc5dda0aea73e7e9678e7e6a3"
+    },
+    {
+      "path": "data/732/li.mtx.gz",
+      "archive_path": "suitesparse/li/li.mtx",
+      "raw_bytes": 35179661,
+      "raw_sha256": "e2835a9d7103ec48896da7cbd1554591d04f2e551c0f05404eb13dadaadfdf7f",
+      "compressed_bytes": 12540536,
+      "compressed_sha256": "369054d07f5dbb88cb940465975ff37dc5d3bce1624d3f85f5ed7fb564a08157"
+    },
+    {
+      "path": "data/1879/viscorocks.mtx.gz",
+      "archive_path": "suitesparse/viscorocks/viscorocks.mtx",
+      "raw_bytes": 35586064,
+      "raw_sha256": "2c7fb6e9321a6d151663b34e46ec7e419a5137bfe494209f468d9a197948634c",
+      "compressed_bytes": 14047830,
+      "compressed_sha256": "7818659f7e703b2b363e6501445c49e7b49c57c401bd4003bf2b2e4f288f26db"
+    },
+    {
+      "path": "data/1434/gas_sensor.mtx.gz",
+      "archive_path": "suitesparse/gas_sensor/gas_sensor.mtx",
+      "raw_bytes": 29171358,
+      "raw_sha256": "f09cb100579072d74b1e59e63949cdb367753f3fecea462bf215caa393251475",
+      "compressed_bytes": 9456990,
+      "compressed_sha256": "fd2e3ed981f135b858cedef964f30908ad68aa5d542e6fa58d8c740330d11d9a"
+    },
+    {
+      "path": "data/1368/SiO.mtx.gz",
+      "archive_path": "suitesparse/SiO/SiO.mtx",
+      "raw_bytes": 20155328,
+      "raw_sha256": "dcdbe57b5daac3d7e2ae8d536f0f0c8a7e62cbfd46d35be35fd78465608d9a74",
+      "compressed_bytes": 4743720,
+      "compressed_sha256": "2bb894c4310341a65aff5a51f09d82bba7cc23d67bd723ea6d20701e7b4362f3"
+    },
+    {
+      "path": "data/1642/invextr1_new.mtx.gz",
+      "archive_path": "suitesparse/invextr1_new/invextr1_new.mtx",
+      "raw_bytes": 53980530,
+      "raw_sha256": "9436d19e77d67b4f044e48956a9e63d9373304fee31c2fe8f0046aff5ef5310d",
+      "compressed_bytes": 23722458,
+      "compressed_sha256": "d85a88c386a1f18037af4c78bddea2c9648781eec12b192ebe046a9c1f5b04fb"
+    },
+    {
+      "path": "data/2834/nv1.mtx.gz",
+      "archive_path": "suitesparse/nv1/nv1.mtx",
+      "raw_bytes": 49340516,
+      "raw_sha256": "8d54caa2475e00824c4840a9c1b72f0bf622ff164852d84411b6284082981c99",
+      "compressed_bytes": 18968911,
+      "compressed_sha256": "184bac46eccaf456d6c122fcee71930efb3d0658c742cd8836c9c561246f5bc6"
+    }
+  ],
+  "gzip": {
+    "compresslevel": 1,
+    "mtime": 0,
+    "filename": ""
+  }
+}

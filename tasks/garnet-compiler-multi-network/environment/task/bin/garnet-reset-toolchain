@@ -1,0 +1,10 @@
+#!/bin/bash
+# Replace /aha (the workspace toolchain) with a fresh copy of /opt/garnet-task/aha-original.
+set -euo pipefail
+W=/app/workspace
+rm -rf "$W/.aha-reset"
+cp -a /opt/garnet-task/aha-original "$W/.aha-reset"
+python3 /opt/garnet-task/lib/relocate_toolchain.py "$W/.aha-reset" --from /opt/garnet-task/aha-original --to /aha
+rm -f "$W/.aha-reset/toolchain-ld-library-path.txt"
+rm -rf "$W/aha" && mv "$W/.aha-reset" "$W/aha"
+echo "garnet-reset-toolchain: /aha restored"

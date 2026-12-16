@@ -1,0 +1,743 @@
+{
+  "packages": [
+    {
+      "package": "m4",
+      "version": "1.4.19-3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/m4/m4_1.4.19-3_amd64.deb",
+      "sha256": "b2dd7bfca426712416e651bb5ff6dabe7d05e4caebbac61d714dbe261b31e4c3",
+      "bytes": 286836,
+      "filename": "m4_1.4.19-3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/m/m4/m4_1.4.19-3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/m4/m4_1.4.19-3_amd64.deb"
+      ]
+    },
+    {
+      "package": "flex",
+      "version": "2.6.4-8.2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/f/flex/flex_2.6.4-8.2_amd64.deb",
+      "sha256": "da3fd55dbb6aff4f7b3187580813e0ef707d0c596402e37c8fd144df60003636",
+      "bytes": 421580,
+      "filename": "flex_2.6.4-8.2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/f/flex/flex_2.6.4-8.2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/f/flex/flex_2.6.4-8.2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libproc2-0",
+      "version": "2:4.0.2-3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/p/procps/libproc2-0_4.0.2-3_amd64.deb",
+      "sha256": "e82ba5d01929eafb8b9954606a3c38b0332a987c2b3432388b4ee7365e54deae",
+      "bytes": 62804,
+      "filename": "libproc2-0_4.0.2-3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/p/procps/libproc2-0_4.0.2-3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/p/procps/libproc2-0_4.0.2-3_amd64.deb"
+      ]
+    },
+    {
+      "package": "procps",
+      "version": "2:4.0.2-3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/p/procps/procps_4.0.2-3_amd64.deb",
+      "sha256": "d9d0e75779cb79af869181f17b93c5c263a2b89cac6a0193c436160a4483ddc1",
+      "bytes": 708712,
+      "filename": "procps_4.0.2-3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/p/procps/procps_4.0.2-3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/p/procps/procps_4.0.2-3_amd64.deb"
+      ]
+    },
+    {
+      "package": "binutils-common",
+      "version": "2.40-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/binutils-common_2.40-2_amd64.deb",
+      "sha256": "ab314134f43a0891a48f69a9bc33d825da748fa5e0ba2bebb7a5c491b026f1a0",
+      "bytes": 2486664,
+      "filename": "binutils-common_2.40-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/binutils/binutils-common_2.40-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/binutils-common_2.40-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libbinutils",
+      "version": "2.40-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libbinutils_2.40-2_amd64.deb",
+      "sha256": "fcf55b99e5f8a78f3c8ce9b6957f1024f394cf20c196b100d308a57e43547710",
+      "bytes": 572104,
+      "filename": "libbinutils_2.40-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/binutils/libbinutils_2.40-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libbinutils_2.40-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libctf-nobfd0",
+      "version": "2.40-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libctf-nobfd0_2.40-2_amd64.deb",
+      "sha256": "ef1dfcf22de41ea90ebd3d505447ccccd999e96b85aa777a1d7d981dc3b347aa",
+      "bytes": 153384,
+      "filename": "libctf-nobfd0_2.40-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/binutils/libctf-nobfd0_2.40-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libctf-nobfd0_2.40-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libctf0",
+      "version": "2.40-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libctf0_2.40-2_amd64.deb",
+      "sha256": "3fb7b6f326be3fae4a87a3d33b9269bd06c1e4346a24bd737f265067e3b7427f",
+      "bytes": 89796,
+      "filename": "libctf0_2.40-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/binutils/libctf0_2.40-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libctf0_2.40-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libgprofng0",
+      "version": "2.40-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libgprofng0_2.40-2_amd64.deb",
+      "sha256": "a3c4092d84f19d13caf90f3c96eec53db8819f0e3a5247434944d71ed75fa53d",
+      "bytes": 812120,
+      "filename": "libgprofng0_2.40-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/binutils/libgprofng0_2.40-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/libgprofng0_2.40-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libjansson4",
+      "version": "2.14-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/j/jansson/libjansson4_2.14-2_amd64.deb",
+      "sha256": "3fc9742f9f1a37bcb9931df6074b4d1483419ef832ad5349f47323e75fc27864",
+      "bytes": 40788,
+      "filename": "libjansson4_2.14-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/j/jansson/libjansson4_2.14-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/j/jansson/libjansson4_2.14-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "binutils-x86-64-linux-gnu",
+      "version": "2.40-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.40-2_amd64.deb",
+      "sha256": "2d7ea8a570d768224d7f2424abbe6f373d2154865a1fa7f56c80d43ecf492521",
+      "bytes": 2245848,
+      "filename": "binutils-x86-64-linux-gnu_2.40-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.40-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/binutils-x86-64-linux-gnu_2.40-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "binutils",
+      "version": "2.40-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/binutils_2.40-2_amd64.deb",
+      "sha256": "83c3e20b53e1fbd84d764c3ba27d26a0376e361ae5d7fb37120196934dd87424",
+      "bytes": 64980,
+      "filename": "binutils_2.40-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/binutils/binutils_2.40-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/binutils/binutils_2.40-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "bison",
+      "version": "2:3.8.2+dfsg-1+b1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/bison/bison_3.8.2+dfsg-1+b1_amd64.deb",
+      "sha256": "a414afd7519c53bfa33415ba5b951bc8b4906877004c49723ffda50a6033c3e8",
+      "bytes": 1174528,
+      "filename": "bison_3.8.2+dfsg-1+b1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/b/bison/bison_3.8.2+dfsg-1+b1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/b/bison/bison_3.8.2+dfsg-1+b1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libicu72",
+      "version": "72.1-3+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/i/icu/libicu72_72.1-3+deb12u1_amd64.deb",
+      "sha256": "f7f6f99c6d7b025914df2447fc93e11d22c44c0c8bdd8b6f36691c9e7ddcef88",
+      "bytes": 9376124,
+      "filename": "libicu72_72.1-3+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/i/icu/libicu72_72.1-3+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/i/icu/libicu72_72.1-3+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libxml2",
+      "version": "2.9.14+dfsg-1.3~deb12u6",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libx/libxml2/libxml2_2.9.14+dfsg-1.3~deb12u6_amd64.deb",
+      "sha256": "4460e39dda10a815881374217cde08474747cfa018358cd8612c14b390eff53b",
+      "bytes": 688760,
+      "filename": "libxml2_2.9.14+dfsg-1.3~deb12u6_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/libx/libxml2/libxml2_2.9.14+dfsg-1.3~deb12u6_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libx/libxml2/libxml2_2.9.14+dfsg-1.3~deb12u6_amd64.deb"
+      ]
+    },
+    {
+      "package": "libarchive13",
+      "version": "3.6.2-1+deb12u5",
+      "url": "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/liba/libarchive/libarchive13_3.6.2-1+deb12u5_amd64.deb",
+      "sha256": "45419b8c7646c1af12783ae31906ce2da4c465c1a948b01f8f44152d8269f403",
+      "bytes": 345488,
+      "filename": "libarchive13_3.6.2-1+deb12u5_amd64.deb",
+      "sources": [
+        "https://security.debian.org/debian-security/pool/updates/main/liba/libarchive/libarchive13_3.6.2-1+deb12u5_amd64.deb",
+        "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/liba/libarchive/libarchive13_3.6.2-1+deb12u5_amd64.deb"
+      ]
+    },
+    {
+      "package": "libbrotli1",
+      "version": "1.0.9-2+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/b/brotli/libbrotli1_1.0.9-2+deb12u1_amd64.deb",
+      "sha256": "e27b3d655fa6fadd7a56f706687e94573c0af68b7d6df394a32a381a3a6c6d8b",
+      "bytes": 274704,
+      "filename": "libbrotli1_1.0.9-2+deb12u1_amd64.deb",
+      "sources": [
+        "https://security.debian.org/debian-security/pool/updates/main/b/brotli/libbrotli1_1.0.9-2+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/b/brotli/libbrotli1_1.0.9-2+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libsasl2-modules-db",
+      "version": "2.1.28+dfsg-10+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/c/cyrus-sasl2/libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb",
+      "sha256": "6c86ca8fe9a7d652e618874b8753b4b6ec6b42ed7649b3f388e38d0a99047ba5",
+      "bytes": 20524,
+      "filename": "libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb",
+      "sources": [
+        "https://security.debian.org/debian-security/pool/updates/main/c/cyrus-sasl2/libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/c/cyrus-sasl2/libsasl2-modules-db_2.1.28+dfsg-10+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libsasl2-2",
+      "version": "2.1.28+dfsg-10+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/c/cyrus-sasl2/libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb",
+      "sha256": "d6f20408e2be92ebd9f5e3b1c1935b075efb3f03abb5f48f7b991a0ad3e2d6a5",
+      "bytes": 59908,
+      "filename": "libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb",
+      "sources": [
+        "https://security.debian.org/debian-security/pool/updates/main/c/cyrus-sasl2/libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/c/cyrus-sasl2/libsasl2-2_2.1.28+dfsg-10+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libldap-2.5-0",
+      "version": "2.5.13+dfsg-5",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/o/openldap/libldap-2.5-0_2.5.13+dfsg-5_amd64.deb",
+      "sha256": "4b6c30f6554149c594628d945edc6003f0eea8d0cc1341638c0e71375db147ed",
+      "bytes": 183248,
+      "filename": "libldap-2.5-0_2.5.13+dfsg-5_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/o/openldap/libldap-2.5-0_2.5.13+dfsg-5_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/o/openldap/libldap-2.5-0_2.5.13+dfsg-5_amd64.deb"
+      ]
+    },
+    {
+      "package": "libnghttp2-14",
+      "version": "1.52.0-1+deb12u3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/n/nghttp2/libnghttp2-14_1.52.0-1+deb12u3_amd64.deb",
+      "sha256": "5a5736cee57e51c1baed869979e6ecdbc6495e939e33203d6cfe3b6e5a149e3f",
+      "bytes": 72404,
+      "filename": "libnghttp2-14_1.52.0-1+deb12u3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/n/nghttp2/libnghttp2-14_1.52.0-1+deb12u3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/n/nghttp2/libnghttp2-14_1.52.0-1+deb12u3_amd64.deb"
+      ]
+    },
+    {
+      "package": "libpsl5",
+      "version": "0.21.2-1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libp/libpsl/libpsl5_0.21.2-1_amd64.deb",
+      "sha256": "4f0d35610204e4e754b057748719744114621f2f6f4202d846c314860a981afb",
+      "bytes": 58684,
+      "filename": "libpsl5_0.21.2-1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/libp/libpsl/libpsl5_0.21.2-1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libp/libpsl/libpsl5_0.21.2-1_amd64.deb"
+      ]
+    },
+    {
+      "package": "librtmp1",
+      "version": "2.4+20151223.gitfa8646d.1-2+b2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/r/rtmpdump/librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb",
+      "sha256": "e1f69020dc2c466e421ec6a58406b643be8b5c382abf0f8989011c1d3df91c87",
+      "bytes": 60824,
+      "filename": "librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/r/rtmpdump/librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/r/rtmpdump/librtmp1_2.4+20151223.gitfa8646d.1-2+b2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libssh2-1",
+      "version": "1.10.0-3+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/libs/libssh2/libssh2-1_1.10.0-3+deb12u1_amd64.deb",
+      "sha256": "fff72a194e493f88e100a2567e22472bb4ab828d429c2956965c6f2f134f1b3a",
+      "bytes": 175976,
+      "filename": "libssh2-1_1.10.0-3+deb12u1_amd64.deb",
+      "sources": [
+        "https://security.debian.org/debian-security/pool/updates/main/libs/libssh2/libssh2-1_1.10.0-3+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/libs/libssh2/libssh2-1_1.10.0-3+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libcurl4",
+      "version": "7.88.1-10+deb12u15",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/c/curl/libcurl4_7.88.1-10+deb12u15_amd64.deb",
+      "sha256": "3042904de01f9c4fbdcf1452b8f81abedcf2b015f9b9deba109063322b5bd68b",
+      "bytes": 392184,
+      "filename": "libcurl4_7.88.1-10+deb12u15_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/c/curl/libcurl4_7.88.1-10+deb12u15_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/c/curl/libcurl4_7.88.1-10+deb12u15_amd64.deb"
+      ]
+    },
+    {
+      "package": "libexpat1",
+      "version": "2.5.0-1+deb12u5",
+      "url": "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/e/expat/libexpat1_2.5.0-1+deb12u5_amd64.deb",
+      "sha256": "cae5ded666d8573dd33060bc66fbac21eea8b101a6b56e2af8bd590fcfa65d79",
+      "bytes": 107940,
+      "filename": "libexpat1_2.5.0-1+deb12u5_amd64.deb",
+      "sources": [
+        "https://security.debian.org/debian-security/pool/updates/main/e/expat/libexpat1_2.5.0-1+deb12u5_amd64.deb",
+        "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/e/expat/libexpat1_2.5.0-1+deb12u5_amd64.deb"
+      ]
+    },
+    {
+      "package": "libjsoncpp25",
+      "version": "1.9.5-4",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libj/libjsoncpp/libjsoncpp25_1.9.5-4_amd64.deb",
+      "sha256": "4ab06b9ce67470579be3112bf2b6b314012f93bfff619580b93a902d6b1221c5",
+      "bytes": 78572,
+      "filename": "libjsoncpp25_1.9.5-4_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/libj/libjsoncpp/libjsoncpp25_1.9.5-4_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libj/libjsoncpp/libjsoncpp25_1.9.5-4_amd64.deb"
+      ]
+    },
+    {
+      "package": "librhash0",
+      "version": "1.4.3-3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/r/rhash/librhash0_1.4.3-3_amd64.deb",
+      "sha256": "d9ba48a51fd4734aaaf3a75fd94b6352a02f9eaa88d3bec84cd0b5d3090f9d2a",
+      "bytes": 134112,
+      "filename": "librhash0_1.4.3-3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/r/rhash/librhash0_1.4.3-3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/r/rhash/librhash0_1.4.3-3_amd64.deb"
+      ]
+    },
+    {
+      "package": "libuv1",
+      "version": "1.44.2-1+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libu/libuv1/libuv1_1.44.2-1+deb12u1_amd64.deb",
+      "sha256": "204f0e13354b44e6d19317887a53dab6f26696e8d95838db970b81f2a393f7fd",
+      "bytes": 135616,
+      "filename": "libuv1_1.44.2-1+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/libu/libuv1/libuv1_1.44.2-1+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libu/libuv1/libuv1_1.44.2-1+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "cmake-data",
+      "version": "3.25.1-1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/c/cmake/cmake-data_3.25.1-1_all.deb",
+      "sha256": "8371f9694da94fd551a3ea653e2e25d99747471ca0b48cc029bf5c792ea590a3",
+      "bytes": 2026484,
+      "filename": "cmake-data_3.25.1-1_all.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/c/cmake/cmake-data_3.25.1-1_all.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/c/cmake/cmake-data_3.25.1-1_all.deb"
+      ]
+    },
+    {
+      "package": "cmake",
+      "version": "3.25.1-1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/c/cmake/cmake_3.25.1-1_amd64.deb",
+      "sha256": "257a11063855f09e48696057fdb1ba2bcf1069502e0302576831dc2fb1571d7f",
+      "bytes": 8692248,
+      "filename": "cmake_3.25.1-1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/c/cmake/cmake_3.25.1-1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/c/cmake/cmake_3.25.1-1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libisl23",
+      "version": "0.25-1.1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/i/isl/libisl23_0.25-1.1_amd64.deb",
+      "sha256": "ebff0b2f8b220c74224197523019366e97ee4770d464bebc48e4865114e4da0e",
+      "bytes": 683060,
+      "filename": "libisl23_0.25-1.1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/i/isl/libisl23_0.25-1.1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/i/isl/libisl23_0.25-1.1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libmpfr6",
+      "version": "4.2.0-1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/mpfr4/libmpfr6_4.2.0-1_amd64.deb",
+      "sha256": "37b7a2b4e78890b6a074777f27b96c84f58e81558ba08410c2b6c0ca4a4ad77b",
+      "bytes": 700900,
+      "filename": "libmpfr6_4.2.0-1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/m/mpfr4/libmpfr6_4.2.0-1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/mpfr4/libmpfr6_4.2.0-1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libmpc3",
+      "version": "1.3.1-1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/mpclib3/libmpc3_1.3.1-1_amd64.deb",
+      "sha256": "d7f79544790e44f9b0c8cb9034a18c58d37f8702a15f32539050718679e52f80",
+      "bytes": 51480,
+      "filename": "libmpc3_1.3.1-1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/m/mpclib3/libmpc3_1.3.1-1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/mpclib3/libmpc3_1.3.1-1_amd64.deb"
+      ]
+    },
+    {
+      "package": "cpp-12",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/cpp-12_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "fedbb98e877adde83c983c6071537ea25ac52b277ac6e4637d85025949ca1454",
+      "bytes": 9767788,
+      "filename": "cpp-12_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/cpp-12_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/cpp-12_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "cpp",
+      "version": "4:12.2.0-3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-defaults/cpp_12.2.0-3_amd64.deb",
+      "sha256": "a63db920f7aa1857a57beab185423deffb6111fa09437a99bbb4ef724fb7ba78",
+      "bytes": 6836,
+      "filename": "cpp_12.2.0-3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-defaults/cpp_12.2.0-3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-defaults/cpp_12.2.0-3_amd64.deb"
+      ]
+    },
+    {
+      "package": "libcc1-0",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libcc1-0_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "4ee6009633003f47de98333ea7f7d8835ec563ae2ac4f30251dbfee04d75d46b",
+      "bytes": 41736,
+      "filename": "libcc1-0_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libcc1-0_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libcc1-0_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libgomp1",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libgomp1_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "48fec46bda7f5b1638b9e959889bfbc20491247d402d120bb152687eb48143d7",
+      "bytes": 115772,
+      "filename": "libgomp1_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libgomp1_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libgomp1_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libitm1",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libitm1_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "0ed5b35dfd1346cccbf065408ec789db6c44c1d0a16ae84533411dea09632979",
+      "bytes": 26140,
+      "filename": "libitm1_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libitm1_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libitm1_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libatomic1",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libatomic1_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "fbd4e154a6b444229ea002cc209df099209c0adc09102e5fd21239a3d2b55e2d",
+      "bytes": 9376,
+      "filename": "libatomic1_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libatomic1_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libatomic1_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libasan8",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libasan8_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "e7ac5d797d7d438a130674a8e463530f06aa02ecf919ca054d75eaa2f7849ec7",
+      "bytes": 2192652,
+      "filename": "libasan8_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libasan8_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libasan8_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "liblsan0",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/liblsan0_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "d234ab339c0ba31a4fb44e2334cf5a8d15b87f2c2f9e74fadfaa877f92dcf22a",
+      "bytes": 969300,
+      "filename": "liblsan0_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/liblsan0_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/liblsan0_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libtsan2",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libtsan2_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "06906663d644a75a1a836382ecd80b61461129c06f02935ce408b25809f6c958",
+      "bytes": 2196972,
+      "filename": "libtsan2_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libtsan2_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libtsan2_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libubsan1",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libubsan1_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "744f52adf00ffd45d44806b1c7e802a36bd27e479c9bc8457128fde357faa530",
+      "bytes": 883056,
+      "filename": "libubsan1_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libubsan1_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libubsan1_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libquadmath0",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libquadmath0_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "3f0c9a4c730da2fdab001cae596625438598fd2996d29d888feeb4c1cdc9011f",
+      "bytes": 144616,
+      "filename": "libquadmath0_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libquadmath0_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libquadmath0_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libgcc-12-dev",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libgcc-12-dev_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "d720259380a84f2ffc6fe516eff5cbe9c8a005138e8d6a5748747ba4b3404a82",
+      "bytes": 2437204,
+      "filename": "libgcc-12-dev_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libgcc-12-dev_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libgcc-12-dev_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "gcc-12",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/gcc-12_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "b46f33cc2ec245e435e043807038cecf4b201ef004800e9dfc1455240360e49d",
+      "bytes": 19268852,
+      "filename": "gcc-12_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/gcc-12_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/gcc-12_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "gcc",
+      "version": "4:12.2.0-3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-defaults/gcc_12.2.0-3_amd64.deb",
+      "sha256": "bb63b0fb2797e2a3a294dab8a02614930c557ec1f4ea96637c244b8b5f87e630",
+      "bytes": 5216,
+      "filename": "gcc_12.2.0-3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-defaults/gcc_12.2.0-3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-defaults/gcc_12.2.0-3_amd64.deb"
+      ]
+    },
+    {
+      "package": "libc-dev-bin",
+      "version": "2.36-9+deb12u14",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/glibc/libc-dev-bin_2.36-9+deb12u14_amd64.deb",
+      "sha256": "f61d923b703401023bec2ac3d9d1c9ad7341930fbe11736f7f5ef64b489d03c4",
+      "bytes": 48056,
+      "filename": "libc-dev-bin_2.36-9+deb12u14_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/glibc/libc-dev-bin_2.36-9+deb12u14_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/glibc/libc-dev-bin_2.36-9+deb12u14_amd64.deb"
+      ]
+    },
+    {
+      "package": "linux-libc-dev",
+      "version": "6.1.190-1",
+      "url": "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/l/linux/linux-libc-dev_6.1.190-1_amd64.deb",
+      "sha256": "a88a129991cbb7db1715bed232c9808b91ac0fb7149660558b9df0d074348f05",
+      "bytes": 2408528,
+      "filename": "linux-libc-dev_6.1.190-1_amd64.deb",
+      "sources": [
+        "https://security.debian.org/debian-security/pool/updates/main/l/linux/linux-libc-dev_6.1.190-1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian-security/20261105T000000Z/pool/updates/main/l/linux/linux-libc-dev_6.1.190-1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libcrypt-dev",
+      "version": "1:4.4.33-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libx/libxcrypt/libcrypt-dev_4.4.33-2_amd64.deb",
+      "sha256": "81ccd29130f75a9e3adabc80e61921abff42f76761e1f792fa2d1bb69af7f52f",
+      "bytes": 118144,
+      "filename": "libcrypt-dev_4.4.33-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/libx/libxcrypt/libcrypt-dev_4.4.33-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libx/libxcrypt/libcrypt-dev_4.4.33-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "libtirpc-dev",
+      "version": "1.3.3+ds-1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libt/libtirpc/libtirpc-dev_1.3.3+ds-1_amd64.deb",
+      "sha256": "03326473eed54ffa27efae19aa5d6aeb402930968f869f318445513093691d55",
+      "bytes": 191428,
+      "filename": "libtirpc-dev_1.3.3+ds-1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/libt/libtirpc/libtirpc-dev_1.3.3+ds-1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libt/libtirpc/libtirpc-dev_1.3.3+ds-1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libnsl-dev",
+      "version": "1.3.0-2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libn/libnsl/libnsl-dev_1.3.0-2_amd64.deb",
+      "sha256": "bb81a188c119cd7fdebae723cbc95887b6c549b2fe4fb7e268a9c8846444da99",
+      "bytes": 66436,
+      "filename": "libnsl-dev_1.3.0-2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/libn/libnsl/libnsl-dev_1.3.0-2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/libn/libnsl/libnsl-dev_1.3.0-2_amd64.deb"
+      ]
+    },
+    {
+      "package": "rpcsvc-proto",
+      "version": "1.4.3-1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/r/rpcsvc-proto/rpcsvc-proto_1.4.3-1_amd64.deb",
+      "sha256": "32ac0692694f8a34cc90c895f4fc739680fb2ef0e2d4870a68833682bf1c81a3",
+      "bytes": 63268,
+      "filename": "rpcsvc-proto_1.4.3-1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/r/rpcsvc-proto/rpcsvc-proto_1.4.3-1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/r/rpcsvc-proto/rpcsvc-proto_1.4.3-1_amd64.deb"
+      ]
+    },
+    {
+      "package": "libc6-dev",
+      "version": "2.36-9+deb12u14",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/glibc/libc6-dev_2.36-9+deb12u14_amd64.deb",
+      "sha256": "0218fc2befcd784c1b0c6292c0a137ce89fad054efaa579ad083bee0f2c01aae",
+      "bytes": 1903668,
+      "filename": "libc6-dev_2.36-9+deb12u14_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/glibc/libc6-dev_2.36-9+deb12u14_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/glibc/libc6-dev_2.36-9+deb12u14_amd64.deb"
+      ]
+    },
+    {
+      "package": "libstdc++-12-dev",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libstdc++-12-dev_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "d28def6c23630432b57cb38a4c2fd67a79d4e0484027386ca6e8d6005c3d7a73",
+      "bytes": 2047292,
+      "filename": "libstdc++-12-dev_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/libstdc++-12-dev_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/libstdc++-12-dev_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "g++-12",
+      "version": "12.2.0-14+deb12u1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/g++-12_12.2.0-14+deb12u1_amd64.deb",
+      "sha256": "68b182badae4ace7d472f1393c559d3532a95a2d70817498b10bb481d2627251",
+      "bytes": 10694076,
+      "filename": "g++-12_12.2.0-14+deb12u1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-12/g++-12_12.2.0-14+deb12u1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-12/g++-12_12.2.0-14+deb12u1_amd64.deb"
+      ]
+    },
+    {
+      "package": "g++",
+      "version": "4:12.2.0-3",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-defaults/g++_12.2.0-3_amd64.deb",
+      "sha256": "26c451a660728cf7c15548a281e17eef2f36fab28499371e83fc2d3accb499d7",
+      "bytes": 1356,
+      "filename": "g++_12.2.0-3_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/g/gcc-defaults/g++_12.2.0-3_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/g/gcc-defaults/g++_12.2.0-3_amd64.deb"
+      ]
+    },
+    {
+      "package": "make",
+      "version": "4.3-4.1",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/make-dfsg/make_4.3-4.1_amd64.deb",
+      "sha256": "a1a83af8cbd854af887b72ad196b1f4af58387815e21ced1000253a116a46e2a",
+      "bytes": 395632,
+      "filename": "make_4.3-4.1_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/m/make-dfsg/make_4.3-4.1_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/m/make-dfsg/make_4.3-4.1_amd64.deb"
+      ]
+    },
+    {
+      "package": "patch",
+      "version": "2.7.6-7",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/p/patch/patch_2.7.6-7_amd64.deb",
+      "sha256": "8c6d49b771530dbe26d7bd060582dc7d2b4eeb603a20789debc1ef4bbbc4ef67",
+      "bytes": 127848,
+      "filename": "patch_2.7.6-7_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/p/patch/patch_2.7.6-7_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/p/patch/patch_2.7.6-7_amd64.deb"
+      ]
+    },
+    {
+      "package": "time",
+      "version": "1.9-0.2",
+      "url": "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/t/time/time_1.9-0.2_amd64.deb",
+      "sha256": "10257c6fe888e6578550b1f20705d282dd630b76f8df0c006aec3031fefe5e23",
+      "bytes": 50776,
+      "filename": "time_1.9-0.2_amd64.deb",
+      "sources": [
+        "https://deb.debian.org/debian/pool/main/t/time/time_1.9-0.2_amd64.deb",
+        "https://snapshot.debian.org/archive/debian/20261105T000000Z/pool/main/t/time/time_1.9-0.2_amd64.deb"
+      ]
+    }
+  ],
+  "base": "python:3.12-slim-bookworm@sha256:0f086103b026048cc50cb5da25ec435c023c5241a83fc44daea593377abc61c4",
+  "package_index_sha256": {
+    "main-Packages.xz": "9e0b5aabb2465b3d2e7a7fe27f9913846277833f7a2826e7767acccff5b588c5",
+    "security-Packages-r2.xz": "534a3b90c58607868048f443240fe1d64341b7697a1e483876089108c579b734"
+  },
+  "total_download_bytes": 89621408,
+  "complete": true
+}

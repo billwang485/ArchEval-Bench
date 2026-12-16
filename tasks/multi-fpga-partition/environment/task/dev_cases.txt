@@ -1,0 +1,15 @@
+neuron
+stereo_vision
+des90
+SLAM_spheric
+segmentation
+openCV
+stap_qrd
+minres
+cholesky_bdti
+sparcT2_core
+LU230
+LU_Network
+sparcT1_chip2
+directrf
+bitcoin_miner

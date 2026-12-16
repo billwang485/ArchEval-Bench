@@ -1,0 +1,257 @@
+variables:
+  {}
+workload:
+  einsums:
+  - name: I
+    tensor_accesses:
+    - name: I_in
+      projection: {B: b, M: m, D: d}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: I
+      projection: {B: b, M: m, D: d}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: true
+    renames: []
+    n_instances: 1
+    tags: []
+  - name: V
+    tensor_accesses:
+    - name: I
+      projection: {B: b, M: m, D: d}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: WV
+      projection: {H: h, E: e, D: d}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: V
+      projection: {B: b, M: m, H: h, E: e}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: []
+    n_instances: 1
+    tags: []
+  - name: K
+    tensor_accesses:
+    - name: I
+      projection: {B: b, M: m, D: d}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: WK
+      projection: {H: h, E: e, D: d}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: K
+      projection: {B: b, M: m, H: h, E: e}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: []
+    n_instances: 1
+    tags: []
+  - name: Q
+    tensor_accesses:
+    - name: I
+      projection: {B: b, M: m, D: d}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: WQ
+      projection: {H: h, E: e, D: d}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: Q
+      projection: {B: b, M: m, H: h, E: e}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: []
+    n_instances: 1
+    tags: []
+  - name: QK
+    tensor_accesses:
+    - name: Q
+      projection: {B: b, M: m, H: h, E: e}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: K
+      projection: {B: b, M: p, H: h, E: e}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: QK
+      projection: {B: b, M: m, P: p, H: h}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: [{name: input, source: Q, expected_count: null}]
+    n_instances: 1
+    tags: []
+  - name: QK_softmax
+    tensor_accesses:
+    - name: QK
+      projection: {B: b, M: m, P: p, H: h}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: QK_softmax
+      projection: {B: b, M: m, P: p, H: h}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: []
+    n_instances: 1
+    tags: []
+  - name: AV
+    tensor_accesses:
+    - name: QK_softmax
+      projection: {B: b, M: m, P: p, H: h}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: V
+      projection: {B: b, M: p, H: h, E: f}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: AV
+      projection: {B: b, M: m, H: h, F: f}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: [{name: input, source: QK_softmax, expected_count: null}]
+    n_instances: 1
+    tags: []
+  - name: Z
+    tensor_accesses:
+    - name: AV
+      projection: {B: b, M: m, H: h, F: f}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: WZ
+      projection: {H: h, F: f, G: g}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: Z
+      projection: {B: b, M: m, G: g}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: []
+    n_instances: 1
+    tags: []
+  - name: FFA
+    tensor_accesses:
+    - name: Z
+      projection: {B: b, M: m, G: g}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: WFFA
+      projection: {G: g, C: c}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: FFA
+      projection: {B: b, M: m, C: c}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: []
+    n_instances: 1
+    tags: []
+  - name: FFB
+    tensor_accesses:
+    - name: FFA
+      projection: {B: b, M: m, C: c}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: WFFB
+      projection: {C: c, J: j}
+      output: false
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    - name: FFB
+      projection: {B: b, M: m, J: j}
+      output: true
+      persistent: false
+      backing_storage_size_scale: 1.0
+      bits_per_value: null
+    iteration_space_shape: []
+    rank_sizes: {}
+    is_copy_operation: false
+    renames: []
+    n_instances: 1
+    tags: []
+  iteration_space_shape: {}
+  rank_sizes: {P: 2048, M: 2048, B: 4, H: 32, E: 128, F: 128, D: 4096, G: 4096, C: 16384, J: 4096}
+  n_instances: 1
+  bits_per_value: {All: 16}
+  persistent_tensors: weight - Intermediates

@@ -1,0 +1,10 @@
+{
+ "unit": "conv5_x",
+ "sta_mhz": 327.0,
+ "multiplier_pes": 196,
+ "bitstream_sha256": "71b950ebe976fcdb037dda69943386199c8536e3b597e394299e6a2215d5edeb",
+ "slow_clock": {
+  "path": "slow_clock",
+  "sta_mhz": 170.0
+ }
+}

@@ -1,0 +1,18 @@
+version: "0.4"
+estimator_plug_ins:
+  - /usr/local/share/accelergy/estimation_plug_ins/accelergy-cacti-plug-in/cacti.estimator.yaml
+  - /usr/local/share/accelergy/estimation_plug_ins/accelergy-adc-plug-in/adc.estimator.yaml
+  - /usr/local/share/accelergy/estimation_plug_ins/accelergy-aladdin-plug-in/aladdin.estimator.yaml
+  - /usr/local/share/accelergy/estimation_plug_ins/accelergy-library-plugin/library.estimator.yaml
+  - /usr/local/share/accelergy/estimation_plug_ins/accelergy-neurosim-plugin/neurosim.estimator.yaml
+  - /usr/local/share/accelergy/estimation_plug_ins/accelergy-table-based-plug-ins/table.estimator.yaml
+  - /usr/local/share/accelergy/estimation_plug_ins/dummy_tables/dummy.estimator.yaml
+primitive_components:
+  - /usr/local/share/accelergy/primitive_component_libs/neurosim_components.lib.yaml
+  - /usr/local/share/accelergy/primitive_component_libs/pim_primitive_component.lib.yaml
+  - /usr/local/share/accelergy/primitive_component_libs/primitive_component.lib.yaml
+  - /usr/local/share/accelergy/primitive_component_libs/soc_primitives.lib.yaml
+compound_components: []
+table_plug_ins:
+  roots:
+    - /usr/local/share/accelergy/estimation_plug_ins/accelergy-table-based-plug-ins/set_of_table_templates

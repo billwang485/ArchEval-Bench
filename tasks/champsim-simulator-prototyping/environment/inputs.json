@@ -1,0 +1,135 @@
+[
+  {
+    "path": "calibration-traces/input-0d7dfcd5adff64ac.trace.xz",
+    "sha256": "570431954e51efbb6100711dbe3340a6b51ae3b6345df37de63fe71e33700a2d",
+    "size": 406096292,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/SPEC17/641.leela_s-1083B.champsimtrace.xz"
+  },
+  {
+    "path": "calibration-traces/input-2affc71db83ad62b.trace.gz",
+    "sha256": "29b507d23a7aa898a7a645b1ac9cd398b145eb00e0fa059cae9ab9f001293691",
+    "size": 5897865815,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/Graph/GMS/gms.subgraphiso_vf2_sequential.soc-pokec-relationships.slice-27.champsimtrace.gz"
+  },
+  {
+    "path": "calibration-traces/input-2df409ea857a373c.trace.xz",
+    "sha256": "b7bef3f68180923fa4b88e1e8a6749487beef99099efce78500a03e3a3e8334e",
+    "size": 1024276764,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/SPEC17/605.mcf_s-665B.champsimtrace.xz"
+  },
+  {
+    "path": "calibration-traces/input-3273ec29b7a573bd.trace.xz",
+    "sha256": "9e84fdeed98f9f8b1f4e7eb3587be3ee65bf7b52718c10543d9053ae7370a4e5",
+    "size": 585081904,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/SPEC17/623.xalancbmk_s-10B.champsimtrace.xz"
+  },
+  {
+    "path": "calibration-traces/input-39e1a63563c0d88a.trace.gz",
+    "sha256": "028736be15736ed5237ba44094b3c90630c15b2a8062378dca748e4c02a2861c",
+    "size": 4062991936,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/gtrace_v2/tahoe/tahoe_0015.champsim.gz"
+  },
+  {
+    "path": "calibration-traces/input-498bf2083b5a0073.trace.xz",
+    "sha256": "d573e76d03fc2109aaba98db1fe380ff92ecccf91baed8035a3d972ea98e2478",
+    "size": 325027976,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/SPEC17/605.mcf_s-1536B.champsimtrace.xz"
+  },
+  {
+    "path": "calibration-traces/input-4adda1a8b9f5b286.trace.gz",
+    "sha256": "6ffb3e1ab6de2340aec7829c2a5e2d33477a6a53a5c0a0c104ccb543475bcf02",
+    "size": 5757614302,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/gtrace_v2/arizona/arizona_0002.champsim.gz"
+  },
+  {
+    "path": "calibration-traces/input-7af87f0a47a86bce.trace.xz",
+    "sha256": "213cf4e664633004ab56458d2e72f19b03849580f45f8d52b1d703e84352b45d",
+    "size": 171839520,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/SPEC17/623.xalancbmk_s-325B.champsimtrace.xz"
+  },
+  {
+    "path": "calibration-traces/input-8200c1b55c3102c2.trace.gz",
+    "sha256": "1d829d69319741820b73f52beb66ad864a9eb792570fde6f04864cc3cf06d65f",
+    "size": 3368588558,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/ai-ml/rwkv_trace_6.champsimtrace.gz"
+  },
+  {
+    "path": "calibration-traces/input-9ed0cfaffa2ccc8f.trace.xz",
+    "sha256": "1b4189326ea620b16385c77babe186e10f6d2faa6737eaeb49de417bfbb883f6",
+    "size": 99536428,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/Graph/Ligra/ligra_Triangle.com-lj.ungraph.gcc_6.3.0_O3.drop_25000M.length_250M.champsimtrace.xz"
+  },
+  {
+    "path": "calibration-traces/input-af0dd1f46efa2ca8.trace.gz",
+    "sha256": "620853efd112f2cdf39e1a053722184a12613a2f14c43909d34b0d29c1b6a32f",
+    "size": 1642577190,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/ai-ml/biogpt.cpp-ggml-model-tocilizumab.1.champsimtrace.gz"
+  },
+  {
+    "path": "calibration-traces/input-ca9f05280eff7278.trace.gz",
+    "sha256": "b01003d2008f0c65e75419a47f700363ae6c9361fb8b8fc2ab3fcc6583176b26",
+    "size": 3568925281,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/gtrace_v2/tahoe/tahoe_0001.champsim.gz"
+  },
+  {
+    "path": "calibration-traces/input-cc5b0a8e10e289a8.trace.gz",
+    "sha256": "7653e497c1bca5f1e565b03140eaa2091fa3064b95b1e7b914ba09b34ec7fa1a",
+    "size": 2563091487,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/Graph/GMS/gms.triangle_count.soc-pokec-relationships.slice-360.champsimtrace.gz"
+  },
+  {
+    "path": "calibration-traces/input-cddd34e9638e01e1.trace.gz",
+    "sha256": "9f6281ff5a0dc7b15ea0136927414cdec02f283a6a2a1fac27d93a7e116219ef",
+    "size": 5943476544,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/Graph/GMS/gms.subgraphiso_vf2_sequential.soc-pokec-relationships.slice-21.champsimtrace.gz"
+  },
+  {
+    "path": "calibration-traces/input-dddd46fc06226667.trace.gz",
+    "sha256": "16790979194b0456f0fdbf64f317789869ea1b970c2db983d382094069c30dd1",
+    "size": 3364468440,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/ai-ml/rwkv_trace_4.champsimtrace.gz"
+  },
+  {
+    "path": "calibration-traces/input-e63ac1b19d1ea47a.trace.gz",
+    "sha256": "2e2539e528d5e04f45f1458748b43c462edc09c268e9aa3763f680090cb0d5fb",
+    "size": 1636615289,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/ai-ml/biogpt.cpp-ggml-model-tocilizumab.3.champsimtrace.gz"
+  },
+  {
+    "path": "calibration-traces/input-f3aec6deb1771441.trace.xz",
+    "sha256": "a4bf5970bf96d95e35007af9772989c4eaffb9312146f0bc6a13919270400e56",
+    "size": 266293532,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/SPEC17/631.deepsjeng_s-928B.champsimtrace.xz"
+  },
+  {
+    "path": "calibration-traces/input-fae30d1125202f9d.trace.gz",
+    "sha256": "4ccf4ba8d01582338c0092701bb3d7301a377410e64a550ff5be82acdd6f3015",
+    "size": 2258149900,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/gtrace_v2/arizona/arizona_0001.champsim.gz"
+  },
+  {
+    "path": "calibration-traces/input-fdb126bf256906ff.trace.xz",
+    "sha256": "66e4af086c5777f8a40318f07f77adcecc337ff014f6998690e704131504d051",
+    "size": 250383304,
+    "mode": "0444",
+    "url": "https://traces.rbera.com/dpc4/SPEC17/641.leela_s-334B.champsimtrace.xz"
+  }
+]

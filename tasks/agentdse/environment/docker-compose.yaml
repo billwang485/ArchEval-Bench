@@ -1,0 +1,23 @@
+services:
+  main:
+    depends_on:
+      evaluator:
+        condition: service_healthy
+    volumes:
+      - evaluator-socket:/run/design-evaluator:ro
+  evaluator:
+    build:
+      context: .
+      dockerfile: EvaluatorDockerfile
+    network_mode: none
+    volumes:
+      - evaluator-socket:/run/design-evaluator
+    tmpfs:
+      - /scratch:mode=0700
+    healthcheck:
+      test: "python3 -c 'import sys; sys.path.insert(0, '\"'\"'/opt/design'\"'\"'); from transport import query; assert query('\"'\"'/status'\"'\"')['\"'\"'max_calls'\"'\"'] == 100'"
+      interval: 2s
+      timeout: 5s
+      retries: 60
+volumes:
+  evaluator-socket: {}
