@@ -1,0 +1,4 @@
+services:
+  main:
+    # Keep PID 1 alive while the collector stops processes owned by the agent.
+    command: "sleep infinity"
