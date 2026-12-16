@@ -1,0 +1,6 @@
+# Already tracked in Git. Skip these build inputs in Harbor Hub archives.
+/environment/data/cifar10/cifar-10-batches-py/data_batch_1
+/environment/data/cifar10/cifar-10-batches-py/data_batch_2
+/environment/data/cifar10/cifar-10-batches-py/data_batch_3
+/environment/data/cifar10/cifar-10-batches-py/data_batch_4
+/environment/data/cifar10/cifar-10-batches-py/data_batch_5

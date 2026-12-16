@@ -8,6 +8,8 @@ COPY bp/ /opt/bp/
 # copies its data into another layer (docs/infra.md, image builds).
 COPY --chown=0:0 --chmod=0600 evaluator/server.py /opt/evaluator/server.py
 COPY --chown=0:0 --chmod=0600 evaluator/traces/ /opt/evaluator/traces/
+COPY restore_development.py development-files.json /opt/input-build/
+RUN python3 /opt/input-build/restore_development.py /opt/evaluator/traces
 COPY --chown=0:0 --chmod=0600 evaluator/counter.py /opt/counter/counter.py
 RUN mkdir -p /opt/bp/bin /var/lib/counter /var/lib/bp-evaluator \
     && g++ -O2 -I/opt/bp -o /opt/bp/bin/bp_sandbox /opt/bp/sandbox.cc -llzma \
