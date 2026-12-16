@@ -1,0 +1,36 @@
+{
+  "schema_version": "ATIF-v1.8",
+  "session_id": "synthetic-format-example",
+  "agent": {
+    "name": "example-agent",
+    "version": "1.0",
+    "model_name": "example-model"
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "source": "user",
+      "message": "Check how many workloads the mapping task contains."
+    },
+    {
+      "step_id": 2,
+      "source": "agent",
+      "message": "I will read the workload catalog.",
+      "tool_calls": [
+        {
+          "tool_call_id": "call-1",
+          "function_name": "read_file",
+          "arguments": {"path": "/problem/suite.json"}
+        }
+      ],
+      "observation": {
+        "results": [
+          {
+            "source_call_id": "call-1",
+            "content": "[Synthetic example. Catalog contents omitted.]"
+          }
+        ]
+      }
+    }
+  ]
+}

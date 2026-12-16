@@ -74,7 +74,7 @@
 <rect x="262.0" y="386" width="616" height="64" rx="10" fill="#ffffff" stroke="#d5dbe3"/>
 <rect x="262.0" y="386" width="616" height="4" fill="#3a73c4" clip-path="url(#clip-start)"/>
 <text x="570" y="415" class="title" text-anchor="middle">Collect the design and supporting evidence</text>
-<text x="570" y="435" class="body" text-anchor="middle">The exporter writes a local archive. Sharing the trajectory is optional.</text>
+<text x="570" y="435" class="body" text-anchor="middle">For an agent run, include its reviewed trajectory along with the design.</text>
 <rect x="24" y="489.0" width="9.68" height="9.68" rx="1.76" fill="#13808f"/><rect x="36.32" y="489.0" width="9.68" height="9.68" rx="1.76" fill="#13808f"/><rect x="24" y="501.32" width="9.68" height="9.68" rx="1.76" fill="#13808f"/><rect x="37.07" y="502.07" width="8.18" height="8.18" rx="1.76" fill="none" stroke="#13808f" stroke-width="1.5" stroke-dasharray="2.5 2"/>
 <text x="56" y="504.5" class="lane" text-anchor="start" style="fill:#13808f">EVALUATION</text>
 <path d="M151,500.0 H286" stroke="#d5dbe3" stroke-width="1.5" stroke-dasharray="1.5 4" stroke-linecap="round"/>

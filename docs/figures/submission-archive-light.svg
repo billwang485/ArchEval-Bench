@@ -35,8 +35,8 @@
 <path d="M696,24h272" stroke="#7c5ad9" stroke-width="4" stroke-linecap="round"/>
 <g transform="translate(677 -201)"><path d="M35.0,245.2 V248.72" stroke="#7c5ad9" stroke-width="1.54"/><circle cx="35.0" cy="244.98" r="1.65" fill="#7c5ad9"/><rect x="24" y="252.9" width="2.2" height="4.4" rx="0.6599999999999999" fill="#7c5ad9"/><rect x="43.8" y="252.9" width="2.2" height="4.4" rx="0.6599999999999999" fill="#7c5ad9"/><rect x="25.76" y="248.28" width="18.48" height="14.520000000000001" rx="4.4" fill="#7c5ad9"/><circle cx="31.7" cy="254.66" r="1.87" fill="#ffffff"/><circle cx="38.3" cy="254.66" r="1.87" fill="#ffffff"/><rect x="32.14" y="258.4" width="5.720000000000001" height="1.3199999999999998" rx="0.6599999999999999" fill="#ffffff"/></g>
 <text x="732" y="59" class="heading" text-anchor="start">Optional trajectory</text>
-<text x="702" y="89" class="detail" text-anchor="start">Add --include-trajectory only</text>
-<text x="702" y="110" class="detail" text-anchor="start">if the agent recorded one.</text>
+<text x="702" y="89" class="detail" text-anchor="start">Use --trajectory-file to add</text>
+<text x="702" y="110" class="detail" text-anchor="start">a reviewed ATIF JSON copy.</text>
 <path d="M168 138 V162 Q168 170 176 170 H390 V197" fill="none" stroke="#8c959f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#head-arrow)"/>
 <path d="M500 138 V197" fill="none" stroke="#8c959f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#head-arrow)"/>
 <path d="M832 138 V162 Q832 170 824 170 H610 V197" fill="none" stroke="#8c959f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#head-arrow)" stroke-dasharray="6 4"/>

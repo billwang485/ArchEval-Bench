@@ -100,7 +100,7 @@ def add_bytes(archive, name, obj):
     archive.addfile(info, io.BytesIO(data))
 
 
-def export(trial, output, trajectory=False):
+def export(trial, output, trajectory=False, *, trajectory_file=None):
     from harbor.models.trial.result import TrialResult
     trial = trial.resolve()
     result = read_json(checked_path(trial, 'result.json'))
@@ -115,7 +115,16 @@ def export(trial, output, trajectory=False):
     config = tomllib.loads((TASKS/task/'task.toml').read_text())
     entries = read_json(checked_path(trial, 'artifacts/manifest.json'))
     paths = collect(trial, config, entries)
-    if trajectory:
+    if trajectory and trajectory_file is not None:
+        raise ValueError('Choose either the recorded trajectory or a reviewed copy.')
+    if trajectory_file is not None:
+        if __package__:
+            from .check_trajectory import check_trajectory
+        else:
+            from check_trajectory import check_trajectory
+        check_trajectory(trajectory_file)
+        paths.append(('agent/trajectory.json', trajectory_file))
+    elif trajectory:
         log = checked_path(trial, 'agent/trajectory.json')
         if not log.is_file() or not log.stat().st_size:
             raise ValueError('No agent/trajectory.json was recorded by this agent')
@@ -123,8 +132,10 @@ def export(trial, output, trajectory=False):
     portable = portable_result(result, task)
     TrialResult.model_validate(portable)
     summary = {'format': 1, 'task': task_name, 'version': config['task']['version'],
-               'exporter_dataset_digest_for_task': digest, 'trajectory_included': trajectory,
+               'exporter_dataset_digest_for_task': digest, 'trajectory_included': trajectory or trajectory_file is not None,
                'files': {}}
+    if trajectory_file is not None:
+        summary['trajectory_source'] = 'provided_copy'
     if (trial / 'lock.json').exists():
         recorded = read_json(checked_path(trial, 'lock.json'))['task']
         summary['recorded_task_digest'] = recorded.get('digest')
@@ -162,17 +173,20 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('trial', type=Path, help='Harbor trial directory, one level below a job')
     p.add_argument('-o', '--output', type=Path, required=True)
-    p.add_argument('--include-trajectory', action='store_true',
-                   help='Include agent/trajectory.json verbatim. Review it for sensitive information first.')
+    logs = p.add_mutually_exclusive_group()
+    logs.add_argument('--trajectory-file', type=Path, metavar='PATH',
+                      help='Include a reviewed ATIF copy from this run instead of the original log.')
+    logs.add_argument('--include-trajectory', action='store_true',
+                      help='Include agent/trajectory.json verbatim. Review it for sensitive information first.')
     args = p.parse_args()
     try:
-        summary = export(args.trial, args.output, args.include_trajectory)
+        summary = export(args.trial, args.output, args.include_trajectory, trajectory_file=args.trajectory_file)
     except (ValueError, KeyError, OSError, TypeError) as error:
         p.error(str(error))
     print(f"Wrote {args.output} for {summary['task']} with {len(summary['files'])} files.")
     if summary.get('recorded_task_digest') != summary['exporter_dataset_digest_for_task']:
         print('Warning: the recorded task digest is missing or differs from the exporter checkout.')
-    print('Trajectory included.' if args.include_trajectory else 'Trajectory omitted.')
+    print('Trajectory included.' if summary['trajectory_included'] else 'Trajectory omitted.')
     print('Inspect the archive before sharing. No design was graded or uploaded.')
 
 

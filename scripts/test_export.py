@@ -63,6 +63,45 @@ class ExportTests(unittest.TestCase):
                     export(trial, out)
                 self.assertIn('agent/trajectory.json', export(trial, out.with_suffix('.extra'), True)['files'])
 
+    def test_reviewed_trajectory(self):
+        trial = self.make_trial(TASKS / 'llm-accelerator-mapping')
+        original = trial / 'agent/trajectory.json'
+        original.write_text('sensitive-original')
+        supplied = self.root / 'reviewed.json'
+        example = (TASKS.parent / 'examples/trajectory.json').read_bytes()
+        supplied.write_bytes(example)
+        archive = self.root / 'reviewed.tar.gz'
+        result = export(trial, archive, trajectory_file=supplied)
+        self.assertTrue(result['trajectory_included'])
+        self.assertEqual(result['trajectory_source'], 'provided_copy')
+        with tarfile.open(archive) as bundle:
+            self.assertEqual(bundle.extractfile('agent/trajectory.json').read(), example)
+            for entry in bundle:
+                if entry.isfile():
+                    self.assertNotIn(b'sensitive-original', bundle.extractfile(entry).read())
+        self.assertEqual(original.read_text(), 'sensitive-original')
+        out = self.root / 'rejected.tar.gz'
+        with self.assertRaises(ValueError):
+            export(trial, out, True, trajectory_file=supplied)
+        for key in ('version', 'step', 'source', 'call_id'):
+            doc = json.loads(example)
+            if key == 'version':
+                del doc['schema_version']
+            if key == 'step':
+                doc['steps'][0]['step_id'] = 7
+            if key == 'source':
+                doc['steps'] = doc['steps'][:1]
+            if key == 'call_id':
+                doc['steps'][1]['observation']['results'][0]['source_call_id'] = 'wrong'
+            supplied.write_text(json.dumps(doc))
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                export(trial, out, trajectory_file=supplied)
+        supplied.unlink()
+        supplied.symlink_to(original)
+        with self.assertRaises(ValueError):
+            export(trial, out, trajectory_file=supplied)
+        self.assertFalse(out.exists())
+
     def test_missing_or_unsafe(self):
         trial = self.make_trial(TASKS / 'llm-accelerator-mapping')
         out = self.root / 'out'
