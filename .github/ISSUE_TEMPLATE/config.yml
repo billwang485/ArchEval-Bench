@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Propose a new task
+    url: https://github.com/billwang485/ArchEval-Bench/blob/main/CONTRIBUTING.md#propose-a-new-task
+    about: Email Chenyu Wang or Zishen Wan with your idea.
+  - name: Request a private evaluation
+    url: https://github.com/billwang485/ArchEval-Bench/blob/main/SUBMISSIONS.md
+    about: Arrange a private transfer of a design or agent trajectory.
