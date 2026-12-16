@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="t d">
+<title id="t">ArchEval</title>
+<desc id="d">ArchEval: a framework for building computer-architecture tasks for AI agents, and the ArchEval 2026 benchmark. Architecture-centric, rigorous evaluation of AI agents. The picture shows an evaluated agent in an offline container that works on a chip design, and a verifier that checks the result.</desc>
+<style>
+.title{font:600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#e6edf3}
+.body{font:400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#9198a1}
+.small{font:500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#9198a1}
+.mono{font:500 13.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.lane{font:600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;letter-spacing:.12em}
+.note{font:italic 400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#c7a96b;opacity:.85}
+.word{font:700 62px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;letter-spacing:-.01em}
+.tagline{font:500 19px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#e6edf3}
+.sub{font:400 14.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#9198a1}
+.block{font:600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}
+</style>
+<defs>
+<marker id="head-trial" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1.5 L8.5,5 L1,8.5 z" fill="#a78bfa"/></marker>
+</defs>
+<clipPath id="clip-hero"><rect x="1" y="1" width="998" height="218" rx="16"/></clipPath>
+<rect x="1" y="1" width="998" height="218" rx="16" fill="#0f141b" stroke="#30363d"/>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#30363d"/></pattern>
+<linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity="1"/></linearGradient>
+<mask id="fade-mask"><rect x="560" y="0" width="440" height="220" fill="url(#fade)"/></mask>
+<rect x="560" y="1" width="439" height="218" fill="url(#dots)" clip-path="url(#clip-hero)" mask="url(#fade-mask)"/>
+<text x="46" y="100" class="word"><tspan fill="#e6edf3">Arch</tspan><tspan fill="#a78bfa">Eval</tspan></text>
+<text x="49" y="138" class="tagline" text-anchor="start">Architecture-centric, rigorous evaluation of AI agents.</text>
+<text x="49" y="170" class="sub" text-anchor="start">A framework for building computer-architecture tasks for AI agents,</text>
+<text x="49" y="190" class="sub" text-anchor="start">and the ArchEval 2026 benchmark.</text>
+<rect x="640" y="72" width="76" height="76" rx="12" fill="#161b22" stroke="#a78bfa" stroke-dasharray="4 3"/>
+<path d="M678.0,90.2 V98.52" stroke="#a78bfa" stroke-width="3.6400000000000006"/><circle cx="678.0" cy="89.68" r="3.9" fill="#a78bfa"/><rect x="652" y="108.4" width="5.2" height="10.4" rx="1.56" fill="#a78bfa"/><rect x="698.8" y="108.4" width="5.2" height="10.4" rx="1.56" fill="#a78bfa"/><rect x="656.16" y="97.48" width="43.68" height="34.32" rx="10.4" fill="#a78bfa"/><circle cx="670.2" cy="112.56" r="4.42" fill="#161b22"/><circle cx="685.8" cy="112.56" r="4.42" fill="#161b22"/><rect x="671.24" y="121.4" width="13.52" height="3.12" rx="1.56" fill="#161b22"/>
+<path d="M722,110.0 H786" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head-trial)"/>
+<rect x="822.66" y="27" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="822.66" y="182" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="791" y="58.66" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="946" y="58.66" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="842.1959999999999" y="27" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="842.1959999999999" y="182" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="791" y="78.196" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="946" y="78.196" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="861.732" y="27" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="861.732" y="182" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="791" y="97.732" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="946" y="97.732" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="881.268" y="27" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="881.268" y="182" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="791" y="117.268" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="946" y="117.268" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="900.804" y="27" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="900.804" y="182" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="791" y="136.804" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="946" y="136.804" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="920.3399999999999" y="27" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="920.3399999999999" y="182" width="5" height="11" rx="1.5" fill="#6e7681"/>
+<rect x="791" y="156.34" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="946" y="156.34" width="11" height="5" rx="1.5" fill="#6e7681"/>
+<rect x="800" y="36" width="148" height="148" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="814.8" y="50.8" width="55.6" height="42.6" rx="4" fill="#58a6ff" fill-opacity=".14" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="842.6" y="76.1" class="block" text-anchor="middle" style="fill:#58a6ff">core</text>
+<rect x="877.6" y="50.8" width="55.6" height="42.6" rx="4" fill="#58a6ff" fill-opacity=".14" stroke="#58a6ff" stroke-width="1.2"/>
+<text x="905.4" y="76.1" class="block" text-anchor="middle" style="fill:#58a6ff">core</text>
+<rect x="814.8" y="100.5" width="118.4" height="23.7" rx="4" fill="#3fb950" fill-opacity=".14" stroke="#3fb950" stroke-width="1.2"/>
+<text x="874.0" y="116.4" class="block" text-anchor="middle" style="fill:#3fb950">cache</text>
+<rect x="814.8" y="131.3" width="68.7" height="37.9" rx="4" fill="#a78bfa" fill-opacity=".14" stroke="#a78bfa" stroke-width="1.2"/>
+<text x="849.1" y="154.3" class="block" text-anchor="middle" style="fill:#a78bfa">accel</text>
+<rect x="890.6" y="131.3" width="42.6" height="37.9" rx="4" fill="#e3b341" fill-opacity=".14" stroke="#e3b341" stroke-width="1.2"/>
+<text x="911.9" y="154.3" class="block" text-anchor="middle" style="fill:#e3b341">mem</text>
+<circle cx="948" cy="36" r="20" fill="#0f141b"/>
+<circle cx="948.0" cy="36.0" r="17.0" fill="#3fb950"/><path d="M940.52,36.68 L945.96,42.120000000000005 L955.82,30.9" fill="none" stroke="#161b22" stroke-width="3.74" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
