@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="325" viewBox="0 0 1000 325" role="img" aria-labelledby="t d">
+<title id="t">What the submission exporter includes</title>
+<desc id="d">Design and task evidence, a reduced run record and an inventory go in the archive. The trajectory is opt-in. The user controls private transfer.</desc>
+<style>
+.title{font:600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#1f2328}
+.body{font:400 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#59636e}
+.small{font:500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#59636e}
+.mono{font:500 13.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+.lane{font:600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;letter-spacing:.12em}
+.note{font:italic 400 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#6b5a3a;opacity:.85}
+.decide{font:600 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#1f2328}
+.heading{font:600 18px Arial,sans-serif;fill:#1f2328}
+.detail{font:400 15.5px Arial,sans-serif;fill:#59636e}
+</style>
+<defs>
+<marker id="head-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1.5 L8.5,5 L1,8.5 z" fill="#8c959f"/></marker>
+<marker id="head-fail" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1.5 L8.5,5 L1,8.5 z" fill="#d1495b"/></marker>
+<marker id="head-infra" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1.5 L8.5,5 L1,8.5 z" fill="#13808f"/></marker>
+<marker id="head-build" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1,1.5 L8.5,5 L1,8.5 z" fill="#3a73c4"/></marker>
+</defs>
+<rect x="2" y="4" width="996" height="317" rx="12" fill="#f6f8fa" stroke="none"/>
+<rect x="22" y="22" width="292" height="115" rx="12" fill="#ffffff" stroke="#d5dbe3"/>
+<path d="M32,24h272" stroke="#3a73c4" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(13 -365)"><path d="M27.52,407.44 H37.2 L42.92,413.16 V428.56 H27.52 Z" fill="#3a73c4"/><path d="M37.2,407.44 V413.16 H42.92" fill="#ffffff" opacity=".55"/><rect x="30.16" y="416.68" width="10.559999999999999" height="1.54" rx="0.6599999999999999" fill="#ffffff"/><rect x="30.16" y="420.2" width="10.559999999999999" height="1.54" rx="0.6599999999999999" fill="#ffffff"/><rect x="30.16" y="423.72" width="7.04" height="1.54" rx="0.6599999999999999" fill="#ffffff"/></g>
+<text x="68" y="59" class="heading" text-anchor="start">Collected outputs</text>
+<text x="38" y="89" class="detail" text-anchor="start">The design, task evidence and</text>
+<text x="38" y="110" class="detail" text-anchor="start">counters where applicable.</text>
+<rect x="354" y="22" width="292" height="115" rx="12" fill="#ffffff" stroke="#d5dbe3"/>
+<path d="M364,24h272" stroke="#13808f" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(345 -447)"><rect x="24" y="489.0" width="9.68" height="9.68" rx="1.76" fill="#13808f"/><rect x="36.32" y="489.0" width="9.68" height="9.68" rx="1.76" fill="#13808f"/><rect x="24" y="501.32" width="9.68" height="9.68" rx="1.76" fill="#13808f"/><rect x="37.07" y="502.07" width="8.18" height="8.18" rx="1.76" fill="none" stroke="#13808f" stroke-width="1.5" stroke-dasharray="2.5 2"/></g>
+<text x="400" y="59" class="heading" text-anchor="start">Run record</text>
+<text x="370" y="89" class="detail" text-anchor="start">Reduced Harbor configuration,</text>
+<text x="370" y="110" class="detail" text-anchor="start">timing and a SHA-256 inventory.</text>
+<rect x="686" y="22" width="292" height="115" rx="12" fill="#ffffff" stroke="#d5dbe3"/>
+<path d="M696,24h272" stroke="#7c5ad9" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(677 -201)"><path d="M35.0,245.2 V248.72" stroke="#7c5ad9" stroke-width="1.54"/><circle cx="35.0" cy="244.98" r="1.65" fill="#7c5ad9"/><rect x="24" y="252.9" width="2.2" height="4.4" rx="0.6599999999999999" fill="#7c5ad9"/><rect x="43.8" y="252.9" width="2.2" height="4.4" rx="0.6599999999999999" fill="#7c5ad9"/><rect x="25.76" y="248.28" width="18.48" height="14.520000000000001" rx="4.4" fill="#7c5ad9"/><circle cx="31.7" cy="254.66" r="1.87" fill="#ffffff"/><circle cx="38.3" cy="254.66" r="1.87" fill="#ffffff"/><rect x="32.14" y="258.4" width="5.720000000000001" height="1.3199999999999998" rx="0.6599999999999999" fill="#ffffff"/></g>
+<text x="732" y="59" class="heading" text-anchor="start">Optional trajectory</text>
+<text x="702" y="89" class="detail" text-anchor="start">Add --include-trajectory only</text>
+<text x="702" y="110" class="detail" text-anchor="start">if the agent recorded one.</text>
+<path d="M168 138 V162 Q168 170 176 170 H390 V197" fill="none" stroke="#8c959f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#head-arrow)"/>
+<path d="M500 138 V197" fill="none" stroke="#8c959f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#head-arrow)"/>
+<path d="M832 138 V162 Q832 170 824 170 H610 V197" fill="none" stroke="#8c959f" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#head-arrow)" stroke-dasharray="6 4"/>
+<rect x="184" y="200" width="632" height="96" rx="12" fill="#ffffff" stroke="#d5dbe3"/>
+<g transform="translate(180 86)"><circle cx="35.0" cy="140.6" r="4.4" fill="#c9892b"/><path d="M26.64,155.12 C26.64,146.32 43.36,146.32 43.36,155.12 Z" fill="#c9892b"/></g>
+<text x="242" y="238" class="heading" text-anchor="start">Local submission archive</text>
+<text x="788" y="237" class="mono" text-anchor="end" style="fill:#13808f">design.tar.gz</text>
+<text x="213" y="272" class="detail" text-anchor="start">Inspect the files before sharing. The exporter performs no upload or scoring.</text>
+</svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="t d">
-<title id="t">ArchEval</title>
-<desc id="d">ArchEval: a framework for building computer-architecture tasks for AI agents, and the ArchEval 2026 benchmark. Architecture-centric, rigorous evaluation of AI agents. The picture shows an evaluated agent in an offline container that works on a chip design, and a verifier that checks the result.</desc>
+<title id="t">ArchEval-Bench</title>
+<desc id="d">Architecture-centric, rigorous evaluation of AI agents. The repository provides development environments and design export for 15 tasks.</desc>
 <style>
 .title{font:600 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#1f2328}
 .body{font:400 13.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;fill:#59636e}
@@ -22,10 +22,10 @@
 <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity="1"/></linearGradient>
 <mask id="fade-mask"><rect x="560" y="0" width="440" height="220" fill="url(#fade)"/></mask>
 <rect x="560" y="1" width="439" height="218" fill="url(#dots)" clip-path="url(#clip-hero)" mask="url(#fade-mask)"/>
-<text x="46" y="100" class="word"><tspan fill="#1f2328">Arch</tspan><tspan fill="#7c5ad9">Eval</tspan></text>
+<text x="46" y="100" class="word"><tspan fill="#1f2328">Arch</tspan><tspan fill="#7c5ad9">Eval</tspan><tspan fill="#1f2328">-Bench</tspan></text>
 <text x="49" y="138" class="tagline" text-anchor="start">Architecture-centric, rigorous evaluation of AI agents.</text>
-<text x="49" y="170" class="sub" text-anchor="start">A framework for building computer-architecture tasks for AI agents,</text>
-<text x="49" y="190" class="sub" text-anchor="start">and the ArchEval 2026 benchmark.</text>
+<text x="49" y="170" class="sub" text-anchor="start">15 open-ended design tasks across 10 areas of computer architecture.</text>
+<text x="49" y="190" class="sub" text-anchor="start">Develop with Harbor and export a design for evaluation.</text>
 <rect x="640" y="72" width="76" height="76" rx="12" fill="#ffffff" stroke="#7c5ad9" stroke-dasharray="4 3"/>
 <path d="M678.0,90.2 V98.52" stroke="#7c5ad9" stroke-width="3.6400000000000006"/><circle cx="678.0" cy="89.68" r="3.9" fill="#7c5ad9"/><rect x="652" y="108.4" width="5.2" height="10.4" rx="1.56" fill="#7c5ad9"/><rect x="698.8" y="108.4" width="5.2" height="10.4" rx="1.56" fill="#7c5ad9"/><rect x="656.16" y="97.48" width="43.68" height="34.32" rx="10.4" fill="#7c5ad9"/><circle cx="670.2" cy="112.56" r="4.42" fill="#ffffff"/><circle cx="685.8" cy="112.56" r="4.42" fill="#ffffff"/><rect x="671.24" y="121.4" width="13.52" height="3.12" rx="1.56" fill="#ffffff"/>
 <path d="M722,110.0 H786" fill="none" stroke="#7c5ad9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#head-trial)"/>
