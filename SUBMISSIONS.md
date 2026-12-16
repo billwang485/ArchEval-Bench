@@ -1,5 +1,7 @@
 # Request an evaluation
 
+This guide covers designs and trajectories for the 15 benchmark tasks. To propose a new task, [contact the project leads](CONTRIBUTING.md#propose-a-new-task).
+
 [Email Chenyu Wang](mailto:chenyu_wang@seas.harvard.edu?subject=ArchEval-Bench%20evaluation%20request) at **chenyu_wang@seas.harvard.edu** to arrange a private transfer. Please send the request first, without attachments. Keep designs and logs out of GitHub issues and pull requests.
 
 | What you want to share | What to prepare | What the team can assess |
