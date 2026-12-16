@@ -4,11 +4,10 @@ import json
 from pathlib import Path
 import sys
 import time
-from urllib.request import urlopen
+from concurrent.futures import ThreadPoolExecutor
+from urllib.request import Request, urlopen
 
 BLOCK = 4 << 20
-PART = 1 << 30
-RELEASE = 'https://github.com/billwang485/ArchEval-Bench/releases/download/cuda-dev-v1'
 
 
 def gzip_header(block):
@@ -29,7 +28,8 @@ def gzip_header(block):
 def download(url, path, size, normalize=False):
     for attempt in range(4):
         try:
-            with urlopen(url, timeout=180) as src, path.open('wb') as out:
+            request = Request(url, headers={'User-Agent': 'ArchEval-Bench/1.0 (+https://github.com/billwang485/ArchEval-Bench)'})
+            with urlopen(request, timeout=180) as src, path.open('wb') as out:
                 first = True
                 while True:
                     block = src.read(BLOCK)
@@ -50,56 +50,28 @@ def download(url, path, size, normalize=False):
             time.sleep(2 ** attempt)
 
 
-def parts(rows, temp, base):
-    total = sum(r['size'] for r in rows)
-    for i, offset in enumerate(range(0, total, PART)):
-        name = 'cuda-dev-%03d.bin' % i
-        print('Reading', name, flush=True)
-        download(base + '/' + name, temp, min(PART, total - offset))
-        with temp.open('rb') as f:
-            yield f
-        temp.unlink()
-
-
-def restore(rows, root, base=RELEASE):
-    root.mkdir(parents=True, exist_ok=True)
-    stream = parts(rows, root / '.part', base)
-    current = None
-    for r in rows:
-        rel = Path(r['path'])
-        if rel.is_absolute() or '..' in rel.parts:
-            raise ValueError(rel)
-        if 'url' in r:
-            if rel.parts[0] != 'calibration-traces':
-                raise ValueError(rel)
-            rel = Path('traces') / rel.name
-        dest = root / rel
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        temp = dest.with_suffix(dest.suffix + '.download')
-        digest = hashlib.sha256()
-        if 'url' in r:
-            print('Reading', rel, flush=True)
-            download(r['url'], temp, r['size'], rel.suffix == '.gz')
-            with temp.open('rb') as f:
-                for block in iter(lambda: f.read(BLOCK), b''):
-                    digest.update(block)
-        else:
-            with temp.open('wb') as f:
-                while f.tell() < r['size']:
-                    if current is None:
-                        current = next(stream)
-                    block = current.read(min(BLOCK, r['size'] - f.tell()))
-                    if not block:
-                        current = None
-                        continue
-                    digest.update(block)
-                    f.write(block)
-        if digest.hexdigest() != r['sha256']:
+def restore_one(row, root):
+    rel = Path(row['path'])
+    if len(rel.parts) != 2 or rel.parts[0] != 'calibration-traces' or rel.suffix not in ('.xz', '.gz'):
+        raise ValueError(rel)
+    dest = root / 'traces' / rel.name
+    temp = dest.with_suffix(dest.suffix + '.download')
+    print('Reading', rel.name, flush=True)
+    download(row['url'], temp, row['size'], rel.suffix == '.gz')
+    with temp.open('rb') as f:
+        if hashlib.file_digest(f, 'sha256').hexdigest() != row['sha256']:
             raise ValueError('SHA-256 mismatch for ' + str(rel))
-        temp.chmod(int(r['mode'], 8))
-        temp.replace(dest)
-    if current is not None and (current.read(1) or next(stream, None) is not None):
-        raise ValueError('Extra CUDA input bytes')
+    temp.chmod(int(row['mode'], 8))
+    temp.replace(dest)
+    print('Verified', rel.name, flush=True)
+
+
+def restore(rows, root):
+    (root / 'traces').mkdir(parents=True, exist_ok=True)
+    if len({Path(r['path']).name for r in rows}) != len(rows):
+        raise ValueError('Duplicate calibration input')
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(lambda row: restore_one(row, root), rows))
 
 
 if __name__ == '__main__':
