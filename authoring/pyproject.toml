@@ -20,6 +20,7 @@ include = [
     "/archeval_authoring/__init__.py",
     "/archeval_authoring/bank_queue.py",
     "/archeval_authoring/cli.py",
+    "/archeval_authoring/demo.py",
     "/archeval_authoring/examples/bank-queue/environment/Dockerfile",
     "/archeval_authoring/examples/bank-queue/environment/requests.json",
     "/archeval_authoring/examples/bank-queue/instruction.md",
@@ -28,12 +29,22 @@ include = [
     "/archeval_authoring/examples/bank-queue/task.toml",
     "/archeval_authoring/examples/bank-queue/tests/grade.py",
     "/archeval_authoring/examples/bank-queue/tests/test.sh",
+    "/archeval_authoring/gates.py",
+    "/archeval_authoring/records.py",
+    "/archeval_authoring/reviews.py",
+    "/archeval_authoring/storage.py",
+    "/archeval_authoring/trials.py",
+    "/archeval_authoring/workspace.py",
 ]
 
 [tool.hatch.build.targets.sdist.force-include]
 "__main__.py" = "__main__.py"
 "docs/bank-queue.md" = "docs/bank-queue.md"
+"docs/conformance.md" = "docs/conformance.md"
 "docs/plan.md" = "docs/plan.md"
 "docs/reviews.md" = "docs/reviews.md"
+"docs/workflow.md" = "docs/workflow.md"
+"tests/cases.json" = "tests/cases.json"
 "tests/test_cli.py" = "tests/test_cli.py"
+"tests/test_conformance.py" = "tests/test_conformance.py"
 "tests/test_example.py" = "tests/test_example.py"

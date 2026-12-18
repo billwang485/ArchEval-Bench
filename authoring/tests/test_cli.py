@@ -1,4 +1,4 @@
-"""Check the two ways of accessing the example from an empty directory."""
+"""Exercise the CLI from an empty working directory."""
 
 import subprocess
 import sys
@@ -52,3 +52,129 @@ class CommandTests(unittest.TestCase):
             link.symlink_to(dest, target_is_directory=True)
             self.invoke(folder, "example", link, status=2)
             self.assertEqual(draft.read_text(), "my edits")
+
+    def test_simulation_and_tampering(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder) / "demo"
+            log = self.invoke(folder, "demo", root)
+            self.assertIn("Fault reproduced", log)
+            self.assertIn("v1.1.0 released: allowed", log)
+            self.assertIn("Simulation only", self.invoke(folder, "status", root))
+            self.invoke(folder, "gate", root, "released", "1.1.0")
+            self.invoke(folder, "gate", root, "trial", "1.0.0", status=1)
+            self.invoke(folder, "approve", root, "--words", "New", status=2)
+            self.invoke(folder, "demo", root, status=2)
+            frozen = root / "tasks/bank-queue/working/v1.1.0"
+            (frozen / "instruction.md").write_text("Changed")
+            self.assertIn(
+                "digest", self.invoke(folder, "gate", root, "trial", "1.1.0", status=1)
+            )
+
+    def test_blank_workspace_and_incomplete_plan(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder) / "blank"
+            self.invoke(folder, "init", root, "--name", "../escape", status=2)
+            self.assertFalse(root.exists())
+            self.invoke(folder, "init", root, "--name", "buffer")
+            self.invoke(folder, "approve", root, "--words", "Approved", status=2)
+            self.invoke(folder, "freeze", root, status=2)
+            self.assertFalse((root / "tasks/buffer/working").exists())
+            self.assertEqual((root / ".state/records/buffer.toml").read_bytes(), b"")
+
+    def test_manual_commands_and_external_trial(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder) / "experiment"
+
+            def run(op, *args, status=0):
+                return self.invoke(folder, op, root, *args, status=status)
+
+            version = "1.0.0"
+
+            def decide(check):
+                run(
+                    "decide",
+                    version,
+                    check,
+                    "--result",
+                    "pass",
+                    "--words",
+                    "Fictional approval",
+                    "--evidence",
+                    "Sample observation",
+                )
+
+            run("init", "--example")
+            run("freeze")
+            self.assertIn("approve the plan", run("gate", "trial", version, status=1))
+            run("approve", "--words", "Fictional plan approval")
+            start = (
+                "trial-start",
+                version,
+                "run-1",
+                "--dump",
+                "evidence/1",
+                "--agent",
+                "example",
+                "--model",
+                "sample",
+            )
+            run(*start, status=1)
+            for check in ("information", "objectivity", "environment"):
+                decide(check)
+            self.assertIn("reward-hacking", run(*start, status=1))
+            decide("reward-hacking")
+            run(*start)
+            run(*start, status=2)
+            scores = root / "result.json"
+            scores.write_text('{"valid": 1, "reaches_level_1": 1}')
+            run("trial-end", "run-1", "--reward", scores)
+            run("trial-end", "run-1", "--reward", scores, status=2)
+            decide("post-run")
+            self.assertIn(
+                "1 reached every baseline", run("gate", "ready", version, status=1)
+            )
+            decide("trial-verdict")
+            run("gate", "ready", version)
+            decide("release")
+            self.assertIn("Citation", run("gate", "released", version, status=1))
+            (root / "tasks/bank-queue/README.md").write_text(
+                "## Citation\n\nhttps://example.org/\n"
+            )
+            run("gate", "released", version)
+
+    def test_review_commands(self):
+        with TemporaryDirectory() as folder:
+            root = Path(folder) / "review"
+            self.invoke(folder, "init", root, "--example")
+            self.invoke(folder, "freeze", root)
+            ref = self.invoke(
+                folder,
+                "review-start",
+                root,
+                "information",
+                "--version",
+                "1.0.0",
+                "--judge",
+                "subagent",
+                "--identity",
+                "Sample",
+            ).strip()
+            review = root / ".state" / ref
+            self.invoke(folder, "review-record", root, ref, status=2)
+            meta = review / "review.toml"
+            at = self.invoke(folder, "now").strip()
+            updated = (
+                meta.read_text()
+                .replace('result = ""', 'result = "pass"')
+                .replace('at = ""', f'at = "{at}"')
+                .replace('summary = ""', 'summary = "Visible inputs suffice."')
+            )
+            meta.write_text(updated)
+            (review / "report.md").write_text("Checked the trace and timing model.")
+            self.invoke(folder, "review-record", root, ref)
+            self.invoke(folder, "review-record", root, ref, status=2)
+            self.invoke(folder, "status", root)
+            meta.write_text(updated + "\n")
+            self.assertIn(
+                "changed review", self.invoke(folder, "status", root, status=1)
+            )
