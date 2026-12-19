@@ -4,7 +4,9 @@
 
 Use this offline tool to freeze a Harbor task, record reviews and check
 whether a version can proceed to trial, analysis or local release.
-The tool records human decisions. It never publishes tasks or runs an agent.
+The tool records human decisions and keeps publication separate. An optional
+[Harbor and Docker runner](docs/harbor.md) checks reference solutions, tests
+example submissions and runs a model agent after the trial gate passes.
 
 ## See a failed review and a repair
 
