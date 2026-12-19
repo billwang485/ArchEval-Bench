@@ -38,7 +38,7 @@ malformed answer both earn zero. Their validity differs, so check both outputs.
 From the repository root, run the local tests with
 
 ```bash
-cd authoring
+cd task-crafter
 python3.12 -m unittest discover -s tests -p test_example.py -v
 ```
 

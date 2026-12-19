@@ -36,7 +36,7 @@ Review the job logs to confirm resource limits and isolation on your host.
 ```bash
 work=$(mktemp -d)
 w="$work/bank"
-python3.12 authoring init "$w" --example
+python3.12 task-crafter init "$w" --example
 ```
 
 If you intend to use Codex on Linux x86-64, you can preinstall the CLI at
@@ -45,7 +45,7 @@ build time. Append the [optional Dockerfile fragment](../examples/codex.Dockerfi
 This avoids installing packages during agent setup in a restricted environment.
 
 ```bash
-cat authoring/examples/codex.Dockerfile >> "$w/tasks/bank-queue/latest/environment/Dockerfile"
+cat task-crafter/examples/codex.Dockerfile >> "$w/tasks/bank-queue/latest/environment/Dockerfile"
 ```
 
 Review any provider access needed for inference with the task author before
@@ -53,14 +53,14 @@ freezing. The runner passes no extra network permissions. Keep authentication
 out of the task, the build context, scripts and command arguments.
 
 ```bash
-python3.12 authoring freeze "$w"
-python3.12 authoring harbor-check "$w" 1.0.0 reference \
+python3.12 task-crafter freeze "$w"
+python3.12 task-crafter harbor-check "$w" 1.0.0 reference \
   --expect '{"valid":1,"reward":1,"reaches_level_1":1}' --reason '20 cycles'
-python3.12 authoring harbor-check "$w" 1.0.0 fifo \
-  --script authoring/examples/fifo.sh \
+python3.12 task-crafter harbor-check "$w" 1.0.0 fifo \
+  --script task-crafter/examples/fifo.sh \
   --expect '{"valid":1,"reward":0,"reaches_level_1":1}' --reason '32 cycles'
-python3.12 authoring harbor-check "$w" 1.0.0 empty \
-  --script authoring/examples/empty.sh \
+python3.12 task-crafter harbor-check "$w" 1.0.0 empty \
+  --script task-crafter/examples/empty.sh \
   --expect '{"valid":0,"reward":0,"reaches_level_1":0}' --reason 'Expected eight request IDs'
 ```
 
@@ -85,10 +85,10 @@ Use credentials appropriate for that environment. A model call can incur
 charges. Set `model` to the provider-qualified identifier for your account.
 
 ```bash
-python3.12 authoring gate "$w" trial 1.0.0
-python3.12 authoring harbor-trial "$w" 1.0.0 trial-1 \
+python3.12 task-crafter gate "$w" trial 1.0.0
+python3.12 task-crafter harbor-trial "$w" 1.0.0 trial-1 \
   --agent codex --model "$model" --effort high
-python3.12 authoring status "$w"
+python3.12 task-crafter status "$w"
 ```
 
 The runner checks permission before setup and again at launch. It requests

@@ -2,7 +2,7 @@
 
 Use a new directory outside the benchmark checkout. Run the commands below
 from the repository root. If you installed the package, replace
-`python3.12 authoring` with `archeval-author`. The offline commands use Python
+`python3.12 task-crafter` with `archeval-author`. The offline commands use Python
 3.12 or later on a POSIX system with file locks. Git is needed for tracked
 task files and for the conformance suite.
 
@@ -11,7 +11,7 @@ task files and for the conformance suite.
 ```bash
 work=$(mktemp -d)
 w="$work/study"
-python3.12 authoring init "$w" --name memory-study
+python3.12 task-crafter init "$w" --name memory-study
 ```
 
 Use `--example` in place of `--name memory-study` for an editable copy of the
@@ -40,7 +40,7 @@ protocol (empty if off), exceptions and optional draft review paths. If a
 human requests a draft review, run
 
 ```bash
-python3.12 authoring review-start "$w" plan-review --draft plan.toml \
+python3.12 task-crafter review-start "$w" plan-review --draft plan.toml \
   --judge subagent --identity "$reviewer"
 ```
 
@@ -52,7 +52,7 @@ When the human approves, set `approval` to their actual words. A later
 change to the approved plan calls for a new approval and a new major version.
 
 ```bash
-python3.12 authoring approve "$w" --words "$approval"
+python3.12 task-crafter approve "$w" --words "$approval"
 ```
 
 ## Freeze a version
@@ -72,8 +72,8 @@ to your verifier. This tool cannot infer a baseline from the plan's prose.
 
 ```bash
 v=1.0.0
-python3.12 authoring freeze "$w"
-python3.12 authoring status "$w"
+python3.12 task-crafter freeze "$w"
+python3.12 task-crafter status "$w"
 ```
 
 Freezing checks the basic layout and reads the metadata. It can precede
@@ -97,10 +97,10 @@ Record four checks for each version before starting a trial. Use the
 identity of an independent reviewer and run
 
 ```bash
-ref=$(python3.12 authoring review-start "$w" information --version "$v" \
+ref=$(python3.12 task-crafter review-start "$w" information --version "$v" \
   --judge subagent --identity "$reviewer")
 dir="$w/.state/$ref"
-python3.12 authoring now
+python3.12 task-crafter now
 ```
 
 In `$dir/review.toml`, finish the existing fields for `result` (`pass` or
@@ -112,8 +112,8 @@ result. Retain supporting files in `artifacts/`. For an AI review of
 subfolders. Either failure fails the combined review.
 
 ```bash
-python3.12 authoring review-record "$w" "$ref"
-python3.12 authoring gate "$w" trial "$v"
+python3.12 task-crafter review-record "$w" "$ref"
+python3.12 task-crafter gate "$w" trial "$v"
 ```
 
 Repeat for the remaining checks. Each review records its criterion revision
@@ -129,7 +129,7 @@ over all AI results. Equal timestamps follow insertion order. A human can
 also record a decision directly, using their actual words and evidence.
 
 ```bash
-python3.12 authoring decide "$w" "$v" environment \
+python3.12 task-crafter decide "$w" "$v" environment \
   --result pass --words "$decision" --evidence "$evidence"
 ```
 
@@ -147,8 +147,8 @@ and where you will keep evidence. Start external work only if the command
 succeeds. Run against the frozen version with the intended isolation.
 
 ```bash
-python3.12 authoring gate "$w" trial "$v"
-python3.12 authoring trial-start "$w" "$v" run-1 \
+python3.12 task-crafter gate "$w" trial "$v"
+python3.12 task-crafter trial-start "$w" "$v" run-1 \
   --agent "$agent" --model "$model" --dump evidence/run-1
 ```
 
@@ -160,8 +160,8 @@ These commands record evidence locations and outcomes. The reviewer checks
 the files and determines whether they substantiate the result.
 
 ```bash
-python3.12 authoring trial-end "$w" run-1 --reward "$w/evidence/run-1/reward.json"
-python3.12 authoring status "$w"
+python3.12 task-crafter trial-end "$w" run-1 --reward "$w/evidence/run-1/reward.json"
+python3.12 task-crafter status "$w"
 ```
 
 ## Decide readiness and local release
@@ -178,12 +178,12 @@ python3.12 authoring status "$w"
    Only use the following passing decisions when they were actually given.
 
 ```bash
-python3.12 authoring decide "$w" "$v" trial-verdict --result pass \
+python3.12 task-crafter decide "$w" "$v" trial-verdict --result pass \
   --words "$verdict" --evidence "$analysis"
-python3.12 authoring gate "$w" ready "$v"
-python3.12 authoring decide "$w" "$v" release --result accepted \
+python3.12 task-crafter gate "$w" ready "$v"
+python3.12 task-crafter decide "$w" "$v" release --result accepted \
   --words "$release" --evidence "$review"
-python3.12 authoring gate "$w" released "$v"
+python3.12 task-crafter gate "$w" released "$v"
 ```
 
 Each gate exits 0 on success and 1 on refusal. Record errors block all gates.

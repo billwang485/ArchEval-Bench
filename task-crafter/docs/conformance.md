@@ -4,7 +4,7 @@ The test suite replays 57 fictional histories spanning 277 actions generated
 with a reference implementation. From the repository root, run
 
 ```bash
-cd authoring
+cd task-crafter
 python3.12 -m unittest discover -s tests -p test_conformance.py -v
 ```
 
