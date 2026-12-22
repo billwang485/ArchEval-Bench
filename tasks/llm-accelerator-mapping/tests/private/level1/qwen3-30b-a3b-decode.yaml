@@ -1,0 +1,434 @@
+mapping:
+  einsums:
+  - einsum: I
+    nodes:
+    - component: MainMemory
+      persistent: false
+      tensors: [I_in]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [I]
+      type: Storage
+    - {rank_variable: d, tile_shape: 1, type: Temporal}
+    - {component: ScalarUnit, einsum: I, type: Compute}
+  - einsum: V
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [WV]
+      type: Storage
+    - component: MainMemory
+      persistent: false
+      tensors: [V]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [I]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [V]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: d, tile_shape: 512, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [I]
+      type: Storage
+    - {rank_variable: e, tile_shape: 32, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [V]
+      type: Storage
+    - {rank_variable: d, tile_shape: 128, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: e, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: hkv, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: d, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [WV]
+      type: Storage
+    - {component: MAC, einsum: V, type: Compute}
+  - einsum: K
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [WK]
+      type: Storage
+    - component: MainMemory
+      persistent: false
+      tensors: [K]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [I]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [K]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: d, tile_shape: 512, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [I]
+      type: Storage
+    - {rank_variable: e, tile_shape: 32, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [K]
+      type: Storage
+    - {rank_variable: d, tile_shape: 128, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: e, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: hkv, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: d, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [WK]
+      type: Storage
+    - {component: MAC, einsum: K, type: Compute}
+  - einsum: Q
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [WQ]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [I]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [Q]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: e, tile_shape: 32, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [Q]
+      type: Storage
+    - {rank_variable: d, tile_shape: 128, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [I]
+      type: Storage
+    - {rank_variable: e, tile_shape: 4, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: e, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: hkv, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: hq, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: d, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [WQ]
+      type: Storage
+    - {component: MAC, einsum: Q, type: Compute}
+  - einsum: QK
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [K_cache]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [Q]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [QK]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: hkv, tile_shape: 1, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [QK]
+      type: Storage
+    - component: LocalBuffer
+      persistent: false
+      tensors: [Q]
+      type: Storage
+    - {rank_variable: p, tile_shape: 128, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: p, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: e, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [K_cache]
+      type: Storage
+    - {rank_variable: hq, tile_shape: 1, type: Temporal}
+    - {component: MAC, einsum: QK, type: Compute}
+  - einsum: QK_softmax
+    nodes:
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [QK_softmax]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [QK]
+      type: Storage
+    - {rank_variable: hq, tile_shape: 1, type: Temporal}
+    - {rank_variable: p, tile_shape: 1, type: Temporal}
+    - {component: LocalBuffer, name: Z, rank_variable: hkv, tile_shape: 1, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [QK]
+      type: Storage
+    - component: LocalBuffer
+      persistent: false
+      tensors: [QK_softmax]
+      type: Storage
+    - {component: ScalarUnit, einsum: QK_softmax, type: Compute}
+  - einsum: AV
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [V_cache]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [QK_softmax]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [AV]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: hkv, tile_shape: 1, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [AV]
+      type: Storage
+    - {rank_variable: p, tile_shape: 128, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [QK_softmax]
+      type: Storage
+    - {component: ProcessingElement, name: reuse_input, rank_variable: f, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: p, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [V_cache]
+      type: Storage
+    - {rank_variable: hq, tile_shape: 1, type: Temporal}
+    - {component: MAC, einsum: AV, type: Compute}
+  - einsum: Z
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [WZ]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [Z]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [AV]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: f, tile_shape: 64, type: 
+        Spatial}
+    - {component: LocalBuffer, name: Z, rank_variable: g, tile_shape: 1024, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [AV]
+      type: Storage
+    - {rank_variable: g, tile_shape: 128, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [Z]
+      type: Storage
+    - {rank_variable: f, tile_shape: 4, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: g, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: f, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: hkv, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: hq, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [WZ]
+      type: Storage
+    - {component: MAC, einsum: Z, type: Compute}
+  - einsum: Z_per_expert
+    nodes:
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [Z]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [Z_per_expert]
+      type: Storage
+    - {rank_variable: g, tile_shape: 1, type: Temporal}
+    - {rank_variable: x, tile_shape: 1, type: Temporal}
+    - {component: ScalarUnit, einsum: Z_per_expert, type: Compute}
+  - einsum: FFG
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [WFFG]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [Z_per_expert]
+      type: Storage
+    - {rank_variable: x, tile_shape: 4, type: Temporal}
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [FFG]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: x, tile_shape: 1, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [FFG]
+      type: Storage
+    - {rank_variable: g, tile_shape: 128, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [Z_per_expert]
+      type: Storage
+    - {rank_variable: c, tile_shape: 128, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: c, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: g, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [WFFG]
+      type: Storage
+    - {component: MAC, einsum: FFG, type: Compute}
+  - einsum: FFU
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [WFFU]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [Z_per_expert]
+      type: Storage
+    - {rank_variable: x, tile_shape: 4, type: Temporal}
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [FFU]
+      type: Storage
+    - {component: LocalBuffer, name: Z, rank_variable: x, tile_shape: 1, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [Z_per_expert]
+      type: Storage
+    - {rank_variable: c, tile_shape: 128, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [FFU]
+      type: Storage
+    - {rank_variable: g, tile_shape: 128, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: c, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: g, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [WFFU]
+      type: Storage
+    - {component: MAC, einsum: FFU, type: Compute}
+  - einsum: FFH
+    nodes:
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [FFH]
+      type: Storage
+    - {rank_variable: x, tile_shape: 4, type: Temporal}
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [FFG]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [FFU]
+      type: Storage
+    - {rank_variable: c, tile_shape: 1, type: Temporal}
+    - {component: LocalBuffer, name: Z, rank_variable: x, tile_shape: 1, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [FFG]
+      type: Storage
+    - component: LocalBuffer
+      persistent: false
+      tensors: [FFH]
+      type: Storage
+    - component: Register
+      persistent: false
+      tensors: [FFU]
+      type: Storage
+    - {component: MAC, einsum: FFH, type: Compute}
+  - einsum: FFD
+    nodes:
+    - component: MainMemory
+      persistent: true
+      tensors: [WFFD]
+      type: Storage
+    - component: MainMemory
+      persistent: false
+      tensors: [FFD]
+      type: Storage
+    - component: GlobalBuffer
+      persistent: false
+      tensors: [FFH]
+      type: Storage
+    - {rank_variable: x, tile_shape: 4, type: Temporal}
+    - {component: LocalBuffer, name: Z, rank_variable: x, tile_shape: 1, type: 
+        Spatial}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [FFH]
+      type: Storage
+    - {rank_variable: j, tile_shape: 128, type: Temporal}
+    - component: LocalBuffer
+      persistent: false
+      tensors: [FFD]
+      type: Storage
+    - {rank_variable: c, tile_shape: 128, type: Temporal}
+    - {component: ProcessingElement, name: reuse_input, rank_variable: j, 
+        tile_shape: 1, type: Spatial}
+    - {component: ProcessingElement, name: reuse_output, rank_variable: c, 
+        tile_shape: 1, type: Spatial}
+    - component: Register
+      persistent: false
+      tensors: [WFFD]
+      type: Storage
+    - {component: MAC, einsum: FFD, type: Compute}
+  - einsum: FFB
+    nodes:
+    - component: MainMemory
+      persistent: false
+      tensors: [FFD]
+      type: Storage
+    - component: MainMemory
+      persistent: false
+      tensors: [FFB]
+      type: Storage
+    - {rank_variable: j, tile_shape: 1, type: Temporal}
+    - {rank_variable: x, tile_shape: 1, type: Temporal}
+    - {component: ScalarUnit, einsum: FFB, type: Compute}

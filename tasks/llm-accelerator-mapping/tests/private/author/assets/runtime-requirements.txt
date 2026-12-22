@@ -1,0 +1,6 @@
+hwcomponents==1.0.114 --hash=sha256:97f4be0a08f69da7308dd4c003058aa1176fd6064b91291b43fde79211a33736
+hwcomponents-adc==1.0.21 --hash=sha256:ac2b1de84d1b093f8f08fdb9b1313f225df84a263ac32c3dd54fa6bfc3530d30
+hwcomponents_cacti==1.0.40 --hash=sha256:0bec35a55fedef890b4c6e12e8c553f765e3eb0e00a7dce41062a35cf889669e
+hwcomponents_library==1.0.58 --hash=sha256:3f7b69c17a0179fb59233b3935bdae8e74e7fbe401f87fffb8419115e8a2a8c7
+hwcomponents-neurosim==1.0.43 --hash=sha256:d539204ac49132acca4e234f2af19f88f8d75270d706df8238ee838f3f76f320
+symengine==0.14.1 --hash=sha256:2a55b8f78541d57a28beda6971bed0a7ddbd585148bb030221f7ca3a0c8e2517

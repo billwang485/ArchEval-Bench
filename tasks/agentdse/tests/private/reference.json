@@ -1,0 +1,33 @@
+{
+  "hw": {
+    "pe_dim": 128,
+    "sp_size": 877,
+    "acc_size": 1568
+  },
+  "mappings": {
+    "_outputs_input.2": "L3[WIO] P7 - L2[WI] N1 K64X - L1[O] S7 R7 Q28 C3X - L0[W] Q4 P16",
+    "_outputs_input.5": "L3[WIO] P2 - L2[WI] N1 K64X - L1[O] Q14 P2 C64X - L0[W] Q4 P14",
+    "_outputs_input.8": "L3[WIO] N1 - L2[WI] N1 K64X - L1[O] S3 R3 Q28 P7 C64X - L0[W] Q2 P8",
+    "_outputs_input.11": "L3[WIO] Q2 - L2[WI] N1 K128X - L1[O] K2 Q14 P4 C64X - L0[W] Q2 P14",
+    "_outputs_input.15": "L3[WIO] P2 - L2[WI] N1 K64X - L1[O] C2 Q14 P2 C128X - L0[W] Q4 P14",
+    "_outputs_input.33": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] C2 Q28 P8 C128X - L0[W] Q2 P7",
+    "_outputs_input.36": "L3[WIO] Q2 P2 - L2[WI] N1 K128X - L1[O] S3 R3 Q14 P2 C128X - L0[W] P7",
+    "_outputs_input.39": "L3[WIO] P2 - L2[WI] N1 K128X - L1[O] K4 Q14 P2 C128X - L0[W] Q2 P7",
+    "_outputs_input.40": "L3[WIO] P2 Q2 - L2[WI] N1 K128X - L1[O] K4 C2 Q7 C128X - L0[W] Q2 P14",
+    "_outputs_input.43": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] C4 Q28 P28 C128X - L0[W] N1",
+    "_outputs_input.46": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] S3 R3 Q14 P28 C128X - L0[W] Q2",
+    "_outputs_input.70": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] K2 C4 Q14 P2 C128X - L0[W] Q2 P14",
+    "_outputs_input.73": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] K2 S3 R3 C2 Q7 P14 C128X - L0[W] Q2",
+    "_outputs_input.76": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] K8 C2 Q14 P14 C128X - L0[W] N1",
+    "_outputs_input.77": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] K8 C4 Q14 P14 C128X - L0[W] N1",
+    "_outputs_input.80": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] K2 C8 Q14 P14 C128X - L0[W] N1",
+    "_outputs_input.83": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] K2 S3 R3 C2 Q7 P14 C128X - L0[W] Q2",
+    "_outputs_input.125": "L3[WIO] N1 - L2[WI] N1 K128X - L1[O] K4 C8 Q14 P2 C128X - L0[W] P7",
+    "_outputs_input.128": "L3[WIO] R3 - L2[WI] N1 K128X - L1[O] K4 S3 C4 Q7 C128X - L0[W] P7",
+    "_outputs_input.131": "L3[WIO] K2 - L2[WI] N1 K128X - L1[O] K8 C4 P7 C128X - L0[W] Q7",
+    "_outputs_input.132": "L3[WIO] K2 C2 - L2[WI] N1 K128X - L1[O] K8 C4 Q7 C128X - L0[W] P7",
+    "_outputs_input.135": "L3[WIO] K2 - L2[WI] N1 K128X - L1[O] K2 C16 P7 C128X - L0[W] Q7",
+    "_outputs_input.138": "L3[WIO] R3 - L2[WI] N1 K128X - L1[O] K4 S3 C4 Q7 C128X - L0[W] P7",
+    "_outputs_3356": "L3[WIO] K4 - L2[WI] N1 K125X - L1[O] K2 C16 C128X - L0[W] N1"
+  }
+}
