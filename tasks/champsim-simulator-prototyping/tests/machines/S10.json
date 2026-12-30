@@ -1,0 +1,448 @@
+{
+ "core": {
+  "branch_recovery_ticks": 8,
+  "buffers": {
+   "decode": 32,
+   "decoded_hit": 32,
+   "dispatch": 32,
+   "input": 16,
+   "instruction_fetch": 64
+  },
+  "clock_period_ps": 250,
+  "data_cache_ports": 2,
+  "decoded_instruction_buffer": {
+   "hit_latency_ticks": 1,
+   "sets": 512,
+   "ways": 8,
+   "window_bytes": 16
+  },
+  "direction_predictor": "perceptron",
+  "frontend_inorder_merge_width": 5,
+  "instruction_cache_ports": 2,
+  "latency_ticks": {
+   "decode": 1,
+   "dispatch": 1,
+   "execute": 0,
+   "schedule": 0
+  },
+  "load_queue_entries": 240,
+  "load_width": 2,
+  "physical_registers": 288,
+  "rob_entries": 576,
+  "scheduler_unexecuted_search_window": 160,
+  "store_queue_entries": 112,
+  "store_width": 2,
+  "target_predictor": "direct-indirect-return",
+  "widths": {
+   "decode": 8,
+   "dispatch": 8,
+   "execute": 8,
+   "fetch": 8,
+   "retire": 8
+  }
+ },
+ "cores": 1,
+ "dram": {
+  "bank_groups_per_rank": 8,
+  "banks_per_group": 4,
+  "burst_transfers": 8,
+  "bus_period_ps": 208,
+  "channel_bytes": 8,
+  "channels": 1,
+  "columns_per_row": 1024,
+  "controller_period_ps": 416,
+  "data_rate_MT_per_s": 4800,
+  "ranks_per_channel": 1,
+  "read_slots": 64,
+  "rows_per_bank": 262144,
+  "rows_per_refresh": 32,
+  "timings_ps": {
+   "bank_group_stall": 416,
+   "burst": 1664,
+   "read_write_turnaround": 32448,
+   "refresh_interval": 3000000,
+   "refresh_occupancy": 259584,
+   "tCAS": 14976,
+   "tRAS": 32448,
+   "tRCD": 14976,
+   "tRP": 14976
+  },
+  "write_high_watermark": 56,
+  "write_low_watermark": 48,
+  "write_slots": 64
+ },
+ "memory_hierarchy": {
+  "DTLB": {
+   "clock_period_ps": 250,
+   "entries": 64,
+   "fill_bandwidth": 2,
+   "fill_latency_ticks": 1,
+   "granularity_bytes": 4096,
+   "hit_latency_ticks": 1,
+   "incoming_queues_per_link": {
+    "prefetch": 0,
+    "read": 16,
+    "write": 16
+   },
+   "internal_prefetch_queue": 0,
+   "kind": "translation",
+   "lookup_address_space": "virtual-page",
+   "lower": "STLB",
+   "mshrs": 8,
+   "prefetch_activation": [
+    "read",
+    "prefetch"
+   ],
+   "prefetch_address_space": "physical",
+   "prefetch_as_demand": false,
+   "prefetcher": "no",
+   "replacement": "lru",
+   "sets": 16,
+   "tag_bandwidth": 2,
+   "tag_stage_entries": 2,
+   "translation": null,
+   "ways": 4
+  },
+  "ITLB": {
+   "clock_period_ps": 250,
+   "entries": 64,
+   "fill_bandwidth": 2,
+   "fill_latency_ticks": 1,
+   "granularity_bytes": 4096,
+   "hit_latency_ticks": 1,
+   "incoming_queues_per_link": {
+    "prefetch": 0,
+    "read": 16,
+    "write": 16
+   },
+   "internal_prefetch_queue": 0,
+   "kind": "translation",
+   "lookup_address_space": "virtual-page",
+   "lower": "STLB",
+   "mshrs": 8,
+   "prefetch_activation": [
+    "read",
+    "prefetch"
+   ],
+   "prefetch_address_space": "virtual",
+   "prefetch_as_demand": false,
+   "prefetcher": "no",
+   "replacement": "lru",
+   "sets": 16,
+   "tag_bandwidth": 2,
+   "tag_stage_entries": 2,
+   "translation": null,
+   "ways": 4
+  },
+  "L1D": {
+   "capacity_bytes": 49152,
+   "clock_period_ps": 250,
+   "entries": 768,
+   "fill_bandwidth": 2,
+   "fill_latency_ticks": 3,
+   "granularity_bytes": 64,
+   "hit_latency_ticks": 2,
+   "incoming_queues_per_link": {
+    "prefetch": 8,
+    "read": 64,
+    "write": 64
+   },
+   "internal_prefetch_queue": 8,
+   "kind": "data",
+   "lookup_address_space": "physical-line",
+   "lower": "L2",
+   "mshrs": 16,
+   "prefetch_activation": [
+    "read",
+    "prefetch"
+   ],
+   "prefetch_address_space": "virtual",
+   "prefetch_as_demand": false,
+   "prefetcher": "berti",
+   "replacement": "lru",
+   "sets": 64,
+   "tag_bandwidth": 2,
+   "tag_stage_entries": 4,
+   "translation": "DTLB",
+   "ways": 12
+  },
+  "L1I": {
+   "capacity_bytes": 65536,
+   "clock_period_ps": 250,
+   "entries": 1024,
+   "fill_bandwidth": 2,
+   "fill_latency_ticks": 2,
+   "granularity_bytes": 64,
+   "hit_latency_ticks": 2,
+   "incoming_queues_per_link": {
+    "prefetch": 32,
+    "read": 64,
+    "write": 64
+   },
+   "internal_prefetch_queue": 32,
+   "kind": "data",
+   "lookup_address_space": "physical-line",
+   "lower": "L2",
+   "mshrs": 8,
+   "prefetch_activation": [
+    "read",
+    "prefetch"
+   ],
+   "prefetch_address_space": "virtual",
+   "prefetch_as_demand": false,
+   "prefetcher": "no",
+   "replacement": "lru",
+   "sets": 128,
+   "tag_bandwidth": 2,
+   "tag_stage_entries": 4,
+   "translation": "ITLB",
+   "ways": 8
+  },
+  "L2": {
+   "capacity_bytes": 2097152,
+   "clock_period_ps": 250,
+   "entries": 32768,
+   "fill_bandwidth": 1,
+   "fill_latency_ticks": 5,
+   "granularity_bytes": 64,
+   "hit_latency_ticks": 5,
+   "incoming_queues_per_link": {
+    "prefetch": 16,
+    "read": 32,
+    "write": 32
+   },
+   "internal_prefetch_queue": 16,
+   "kind": "data",
+   "lookup_address_space": "physical-line",
+   "lower": "LLC",
+   "mshrs": 32,
+   "prefetch_activation": [
+    "read",
+    "prefetch"
+   ],
+   "prefetch_address_space": "physical",
+   "prefetch_as_demand": false,
+   "prefetcher": "pythia",
+   "replacement": "lru",
+   "sets": 2048,
+   "tag_bandwidth": 1,
+   "tag_stage_entries": 5,
+   "translation": "STLB",
+   "ways": 16
+  },
+  "LLC": {
+   "capacity_bytes": 3145728,
+   "clock_period_ps": 250,
+   "entries": 49152,
+   "fill_bandwidth": 1,
+   "fill_latency_ticks": 18,
+   "granularity_bytes": 64,
+   "hit_latency_ticks": 17,
+   "incoming_queues_per_link": {
+    "prefetch": 32,
+    "read": 32,
+    "write": 32
+   },
+   "internal_prefetch_queue": 32,
+   "kind": "data",
+   "lookup_address_space": "physical-line",
+   "lower": "DRAM",
+   "mshrs": 64,
+   "prefetch_activation": [
+    "read",
+    "prefetch"
+   ],
+   "prefetch_address_space": "physical",
+   "prefetch_as_demand": false,
+   "prefetcher": "no",
+   "replacement": "drrip",
+   "sets": 4096,
+   "tag_bandwidth": 1,
+   "tag_stage_entries": 17,
+   "translation": null,
+   "ways": 12
+  },
+  "STLB": {
+   "clock_period_ps": 250,
+   "entries": 1536,
+   "fill_bandwidth": 1,
+   "fill_latency_ticks": 4,
+   "granularity_bytes": 4096,
+   "hit_latency_ticks": 4,
+   "incoming_queues_per_link": {
+    "prefetch": 0,
+    "read": 32,
+    "write": 32
+   },
+   "internal_prefetch_queue": 0,
+   "kind": "translation",
+   "lookup_address_space": "virtual-page",
+   "lower": "PTW",
+   "mshrs": 16,
+   "prefetch_activation": [
+    "read",
+    "prefetch"
+   ],
+   "prefetch_address_space": "physical",
+   "prefetch_as_demand": false,
+   "prefetcher": "no",
+   "replacement": "lru",
+   "sets": 128,
+   "tag_bandwidth": 1,
+   "tag_stage_entries": 4,
+   "translation": null,
+   "ways": 12
+  }
+ },
+ "policies": {
+  "berti": {
+   "current_pages": 63,
+   "delta_counter_bits": 32,
+   "elapsed_latency_bits": 64,
+   "examined_deltas": 7,
+   "high_confidence": 2,
+   "ip_entries": 1024,
+   "ip_index_bits": 10,
+   "maximum_burst": 3,
+   "medium_confidence": 2,
+   "page_tag_bits": 32,
+   "previous_prefetches": 512,
+   "previous_requests": 1024,
+   "record_pages": 1407,
+   "timestamp_bits": 16,
+   "tracked_deltas": 10
+  },
+  "drrip": {
+   "brrip_period": 32,
+   "maximum_rrpv": 3,
+   "selector_bits": 10
+  },
+  "perceptron": {
+   "history_bits": 24,
+   "perceptrons": 163,
+   "saved_predictions": 100,
+   "training_threshold": 60,
+   "weight_bits": 8,
+   "weight_maximum": 127,
+   "weight_minimum": -128
+  },
+  "pythia": {
+   "action_confidence_entries_per_page": 2,
+   "actions": [
+    1,
+    3,
+    4,
+    5,
+    10,
+    11,
+    12,
+    22,
+    23,
+    30,
+    32,
+    -1,
+    -3,
+    -6,
+    0
+   ],
+   "alpha": 0.006508802942367162,
+   "degree_thresholds": [
+    1,
+    3,
+    8
+   ],
+   "degrees": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "epsilon": 0.0018228444309622588,
+   "features": [
+    "instruction-address",
+    "instruction-address-and-block-delta"
+   ],
+   "gamma": 0.556300959940946,
+   "high_bandwidth_rewards": {
+    "incorrect": -14,
+    "late": 12,
+    "none": -2,
+    "outside_page": -12,
+    "timely": 20
+   },
+   "high_bandwidth_threshold": 12,
+   "history_entries_per_page": {
+    "deltas": 5,
+    "instruction_addresses": 5,
+    "offsets": 5
+   },
+   "rewards": {
+    "incorrect": -8,
+    "late": 12,
+    "none": -4,
+    "outside_page": -12,
+    "timely": 20
+   },
+   "signature_entries": 64,
+   "tile_counts": [
+    128,
+    128
+   ],
+   "tilings": [
+    3,
+    3
+   ],
+   "tracker_entries": 256
+  },
+  "target_prediction": {
+   "call_size_entries": 1024,
+   "conditional_history_bits": 12,
+   "direct_sets": 1024,
+   "direct_ways": 8,
+   "indirect_entries": 4096,
+   "return_stack_entries": 64
+  }
+ },
+ "reset": "fresh process and machine per case; warmup state carries into measurement",
+ "schema": "processor-machine-2",
+ "translation": {
+  "levels": 5,
+  "mapping_penalty_ps": 50000,
+  "page_bytes": 4096,
+  "page_table_index_bits": 9,
+  "page_table_page_bytes": 4096,
+  "physical_bytes": 68719476736,
+  "pte_bytes": 8,
+  "walk": {
+   "clock_period_ps": 250,
+   "configured_mshr_entries": 5,
+   "fill_bandwidth": 2,
+   "local_hit_latency_ticks": 0,
+   "memory_path": "L1D",
+   "read_bandwidth": 2,
+   "read_queue": 16,
+   "structure_caches": [
+    {
+     "level": 5,
+     "sets": 1,
+     "ways": 2
+    },
+    {
+     "level": 4,
+     "sets": 1,
+     "ways": 4
+    },
+    {
+     "level": 3,
+     "sets": 2,
+     "ways": 4
+    },
+    {
+     "level": 2,
+     "sets": 4,
+     "ways": 8
+    }
+   ]
+  }
+ }
+}

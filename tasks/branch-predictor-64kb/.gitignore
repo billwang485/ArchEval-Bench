@@ -12,3 +12,15 @@
 /environment/evaluator/traces/full/471.omnetpp-188B.bt.xz
 /environment/evaluator/traces/full/473.astar-153B.bt.xz
 /environment/evaluator/traces/full/483.xalancbmk-127B.bt.xz
+/tests/traces/600.perlbench_s-1273B.bt.xz
+/tests/traces/600.perlbench_s-570B.bt.xz
+/tests/traces/602.gcc_s-1850B.bt.xz
+/tests/traces/602.gcc_s-734B.bt.xz
+/tests/traces/605.mcf_s-1152B.bt.xz
+/tests/traces/605.mcf_s-1536B.bt.xz
+/tests/traces/620.omnetpp_s-874B.bt.xz
+/tests/traces/623.xalancbmk_s-165B.bt.xz
+/tests/traces/623.xalancbmk_s-700B.bt.xz
+/tests/traces/625.x264_s-33B.bt.xz
+/tests/traces/631.deepsjeng_s-928B.bt.xz
+/tests/traces/641.leela_s-800B.bt.xz

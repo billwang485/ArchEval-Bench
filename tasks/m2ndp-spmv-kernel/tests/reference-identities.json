@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "trace_sha256": {
+    "1": "28e6ade5f656d4dc24e4545a26acf48a28783e24b84c918666afb9402f64a165",
+    "2": "9ced4b1dbb0951547293533f2dc171691d6433ae5b3609aaf298d83f5eb3c146"
+  },
+  "selection_sha256": "4efd465fd0e31ae46ea0537cf394a5ee8311c9a8dd3b031b9da91194f6e33710"
+}

@@ -51,10 +51,12 @@ RUN set -eu; \
       > /tmp/traces.list; \
     awk -v seg=67108864 '{for (s = 0; s < $2; s += seg) {e = s + seg - 1; if (e >= $2) e = $2 - 1; \
         printf "%s %d %d %s.part%05d\n", $3, s, e, $3, s / seg}}' /tmp/traces.list \
-      | xargs -L 1 -P 12 sh -c 'curl -fsSL --retry 8 --retry-all-errors --retry-delay 20 \
-          --connect-timeout 30 --speed-limit 100000 --speed-time 60 -r "$2-$3" -o "$4" \
-          "https://dpc3.compas.cs.stonybrook.edu/champsim-traces/speccpu/$1" \
-          && test "$(stat -c %s "$4")" -eq "$(($3 - $2 + 1))"' sh; \
+      | xargs -L 1 -P 12 sh -c 'case "$1" in 4*) record=10959705 ;; 6*) record=10960004 ;; *) exit 1 ;; esac; \
+          fetch() { curl -fsSL --retry "$1" --retry-all-errors --retry-delay 20 \
+              --connect-timeout 30 --speed-limit 100000 --speed-time 60 -r "$3-$4" -o "$5" "$2" \
+              && test "$(stat -c %s "$5")" -eq "$(($4 - $3 + 1))"; }; \
+          fetch 0 "https://dpc3.compas.cs.stonybrook.edu/champsim-traces/speccpu/$1" "$2" "$3" "$4" \
+          || fetch 8 "https://zenodo.org/records/$record/files/$1" "$2" "$3" "$4"' sh; \
     awk '{print $3}' /tmp/traces.list | while read -r f; do cat "$f".part* > "$f"; rm "$f".part*; done; \
     awk '{print $1 "  " $3}' /tmp/traces.list | sha256sum -c -; \
     test "$(ls | wc -l)" -eq 12; \

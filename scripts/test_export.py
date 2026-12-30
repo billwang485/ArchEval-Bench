@@ -89,7 +89,7 @@ class ExportTests(unittest.TestCase):
                     self.assertIs(exported['config']['verifier']['disable'], False)
                     self.assertNotIn('verifier_result', exported)
                     self.assertFalse(any(n.startswith('verifier/') for n in archive.getnames()))
-        self.assertEqual(scored, 5)
+        self.assertEqual(scored, 13)
 
     def test_reviewed_trajectory(self):
         trial = self.make_trial(TASKS / 'llm-accelerator-mapping')

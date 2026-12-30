@@ -1,0 +1,9 @@
+# M N K fmt data seed: the development set's special and wide-range tiles
+16 64 256 E4M3 special 9000
+16 64 256 E4M3 random 9001
+64 32 512 E4M3 special 9002
+64 32 512 E4M3 random 9003
+16 64 256 E5M2 special 9004
+16 64 256 E5M2 random 9005
+64 32 512 E5M2 special 9006
+64 32 512 E5M2 random 9007

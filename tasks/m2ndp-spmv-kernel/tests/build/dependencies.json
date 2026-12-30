@@ -1,0 +1,58 @@
+[
+  {
+    "name": "boost",
+    "version": "1.79.0",
+    "url": "https://archives.boost.io/release/1.79.0/source/boost_1_79_0.tar.bz2",
+    "expected_sha256": "475d589d51a7f8b3ba2ba4eda022b170e562ca3b760ee922c146b6c65856ef39",
+    "max_bytes": 113456811,
+    "archive_bytes": 113456811
+  },
+  {
+    "name": "robin-hood-hashing",
+    "version": "3.11.5",
+    "url": "https://github.com/martinus/robin-hood-hashing/archive/refs/tags/3.11.5.tar.gz",
+    "expected_sha256": "3693e44dda569e9a8b87ce8263f7477b23af448a3c3600c8ab9004fe79c20ad0",
+    "max_bytes": 177134,
+    "archive_bytes": 177134
+  },
+  {
+    "name": "spdlog",
+    "version": "1.11.0",
+    "url": "https://github.com/gabime/spdlog/archive/v1.11.0.tar.gz",
+    "expected_sha256": "ca5cae8d6cac15dae0ec63b21d6ad3530070650f68076f3a4a862ca293a858bb",
+    "max_bytes": 373033,
+    "archive_bytes": 373033
+  },
+  {
+    "name": "fp16",
+    "version": "cci.20200514",
+    "url": "https://github.com/Maratyszcza/FP16/archive/4dfe081cf6bcd15db339cf2680b9281b8451eeb3.zip",
+    "expected_sha256": "d973501a40c55126b31accc2d9f08d931ec3cc190c0430309a5e341d3c0ce32a",
+    "max_bytes": 91462,
+    "archive_bytes": 91462
+  },
+  {
+    "name": "half",
+    "version": "2.2.0",
+    "url": "https://sourceforge.net/projects/half/files/half/2.2.0/half-2.2.0.zip",
+    "expected_sha256": "1d1d9e482fb95fcd7cab0953a4bd35e00b86578f11cb6939a067811a055a563b",
+    "max_bytes": 47558,
+    "archive_bytes": 47558
+  },
+  {
+    "name": "fmt",
+    "version": "9.0.0",
+    "url": "https://github.com/fmtlib/fmt/releases/download/9.0.0/fmt-9.0.0.zip",
+    "expected_sha256": "fc96dd2d2fdf2bded630787adba892c23cb9e35c6fd3273c136b0c57d4651ad6",
+    "max_bytes": 1260051,
+    "archive_bytes": 1260051
+  },
+  {
+    "name": "psimd",
+    "version": "cci.20200517",
+    "url": "https://github.com/Maratyszcza/psimd/archive/072586a71b55b7f8c584153d223e95687148a900.zip",
+    "expected_sha256": "dc615342bcbe51ca885323e51b68b90ed9bb9fa7df0f4419dbfa0297d5e837b7",
+    "max_bytes": 8327,
+    "archive_bytes": 8327
+  }
+]
